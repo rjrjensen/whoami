@@ -1,5 +1,17 @@
 import { fmtMonth, slug, type Variant } from "@/lib/resume";
 
+// Skills in these groups are how Ryan works, not what he built with. They stay on the Skills page (and still link
+// skills to jobs), but a job card shows only its technical tags, so the stack stands out.
+const SOFT_GROUPS = new Set(["Project Management", "Leadership"]);
+const TAGS_SHOWN = 10;
+
+function technicalTags(variant: Variant, technologies: string[]) {
+  const soft = new Set(variant.skills.filter((g) => SOFT_GROUPS.has(g.name)).flatMap((g) => g.keywords.map((k) => k.name)));
+  return technologies.filter((t) => !soft.has(t));
+}
+
+const tagClass = "rounded-full bg-surface-2 px-2.5 py-1 font-mono text-xs text-muted";
+
 export function Experience({ variant }: { variant: Variant }) {
   return (
     <section id="experience" aria-labelledby="experience-title" className="mx-auto max-w-6xl px-4 py-20 sm:px-6">
@@ -80,22 +92,45 @@ export function Experience({ variant }: { variant: Variant }) {
                 </ol>
               )}
 
-              {job.technologies && (
-                <div className="mt-5">
-                  <h3 className="sr-only">Technologies</h3>
-                  <ul className="flex flex-wrap gap-1.5" aria-label="Technologies">
-                    {job.technologies.map((t) => (
-                      <li key={t} className="rounded-full bg-surface-2 px-2.5 py-1 font-mono text-xs text-muted">
-                        {t}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              )}
+              <Technologies tags={technicalTags(variant, job.technologies ?? [])} />
             </article>
           </li>
         ))}
       </ol>
     </section>
+  );
+}
+
+function Technologies({ tags }: { tags: string[] }) {
+  if (!tags.length) return null;
+  const shown = tags.slice(0, TAGS_SHOWN);
+  const rest = tags.slice(TAGS_SHOWN);
+  return (
+    <div className="mt-5">
+      <h3 className="sr-only">Technologies</h3>
+      <ul className="flex flex-wrap gap-1.5" aria-label="Technologies">
+        {shown.map((t) => (
+          <li key={t} className={tagClass}>
+            {t}
+          </li>
+        ))}
+      </ul>
+      {rest.length > 0 && (
+        // Native disclosure: works without JavaScript, and the summary reads as "+N more" to screen readers too.
+        <details className="group mt-1.5">
+          <summary className="inline-flex min-h-8 cursor-pointer list-none items-center rounded-full border border-line px-2.5 font-mono text-xs text-accent hover:border-accent [&::-webkit-details-marker]:hidden">
+            <span className="group-open:hidden">+{rest.length} more</span>
+            <span className="hidden group-open:inline">Show fewer</span>
+          </summary>
+          <ul className="mt-1.5 flex flex-wrap gap-1.5" aria-label="More technologies">
+            {rest.map((t) => (
+              <li key={t} className={tagClass}>
+                {t}
+              </li>
+            ))}
+          </ul>
+        </details>
+      )}
+    </div>
   );
 }

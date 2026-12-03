@@ -129,7 +129,7 @@ export function FitCheckForm({ variant, compact = false }: { variant: VariantId;
   const ids = { jd: `fit-check-jd${suffix}`, count: `fit-check-count${suffix}`, privacy: `fit-check-privacy${suffix}`, nudgeTip: `fit-check-nudge-tip${suffix}` };
 
   return (
-    <form onSubmit={submit} className="max-w-3xl">
+    <form onSubmit={submit} className={compact ? "" : "max-w-4xl"}>
       <label htmlFor={ids.jd} className="font-medium">
         Job description
       </label>
@@ -143,10 +143,10 @@ export function FitCheckForm({ variant, compact = false }: { variant: VariantId;
           required
           minLength={MIN_CHARS}
           maxLength={MAX_CHARS}
-          rows={compact ? 4 : 10}
+          rows={compact ? 9 : 14}
           aria-describedby={`${ids.count} ${ids.privacy}`}
           placeholder="Paste the full posting, including the requirements and qualifications."
-          className="block w-full resize-y rounded-2xl border border-line bg-surface p-4 text-base leading-relaxed placeholder:text-muted focus:border-accent"
+          className="block w-full resize-y rounded-2xl border border-line bg-surface p-5 text-base leading-relaxed shadow-[0_1px_0_var(--line)] placeholder:text-muted focus:border-accent"
         />
         {state.phase === "checking" && <checking-orb />}
       </div>
@@ -285,6 +285,8 @@ function Report({ report, variant, headingRef }: { report: FitReport; variant: V
   const pdf = d.formats.some((f) => f.ext === "pdf") ? "pdf" : "docx";
   const { email } = site.variants[variant].basics;
   const role = [report.role.title, report.role.company && `at ${report.role.company}`].filter(Boolean).join(" ");
+  // Strengths already have their own cards above, so the Demonstrated list leaves them out and says so.
+  const isStrength = (i: ReportItem) => report.strengths.some((s) => s.requirement === i.requirement);
   const groups = ORDER.map((s) => [s, report.items.filter((i) => i.status === s)] as const).filter(([, items]) => items.length);
 
   return (
@@ -329,11 +331,22 @@ function Report({ report, variant, headingRef }: { report: FitReport; variant: V
               <StatusIcon status={status} />
               {STATUS[status].label} <span className="font-normal text-muted">({items.length})</span>
             </h4>
-            <ul className="mt-2 divide-y divide-line border-y border-line">
-              {items.map((item, i) => (
-                <Item key={i} item={item} variant={variant} />
-              ))}
-            </ul>
+            {items.some(isStrength) && (
+              <p className="mt-1 text-sm text-muted">
+                {items.every(isStrength)
+                  ? `All ${items.length} are listed under Strengths above.`
+                  : `Plus ${items.filter(isStrength).length} listed under Strengths above.`}
+              </p>
+            )}
+            {items.some((i) => !isStrength(i)) && (
+              <ul className="mt-2 divide-y divide-line border-y border-line">
+                {items
+                  .filter((i) => !isStrength(i))
+                  .map((item, i) => (
+                    <Item key={i} item={item} variant={variant} />
+                  ))}
+              </ul>
+            )}
           </section>
         ))}
       </section>
@@ -354,6 +367,12 @@ function Report({ report, variant, headingRef }: { report: FitReport; variant: V
           className="inline-flex min-h-12 items-center rounded-full border border-line bg-bg px-6 font-medium transition-colors hover:bg-surface-2"
         >
           Email me about this role
+        </a>
+        <a
+          href={`${pageHref(variant, "contact")}#book`}
+          className="inline-flex min-h-12 items-center rounded-full border border-line bg-bg px-6 font-medium transition-colors hover:bg-surface-2"
+        >
+          Book a call
         </a>
       </div>
       <p className="mt-6 text-sm text-muted">

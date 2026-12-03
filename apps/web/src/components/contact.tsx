@@ -39,7 +39,7 @@ export function Contact({ variant: v }: { variant: Variant }) {
         </div>
       </section>
 
-      <section aria-labelledby="book-title" className="bg-bg">
+      <section id="book" aria-labelledby="book-title" className="bg-bg">
         <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
           <h2 id="book-title" className="font-display text-4xl sm:text-5xl">
             Or grab a time on my calendar.

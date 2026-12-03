@@ -19,3 +19,7 @@ infra/tfplan
 
 # Wrangler local state
 .wrangler/
+
+# macOS and local browser-tool scratch
+.DS_Store
+.playwright-mcp/
