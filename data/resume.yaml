@@ -230,7 +230,7 @@ work:
         tags: [architecture]
       - text: Built resiliency and fallback plans into critical third-party integrations, including ACH payments.
         tags: [architecture, vendors]
-    technologies: [".NET Framework 4.5 → .NET 10", AngularJS → Next.js, SQL Server → PostgreSQL, EC2 → CloudFront + Lambda + OpenNext, SQL Jobs → Linux (crontab), Terraform, Production software engineering, Vendor partnership, Enterprise architecture, Working without source control, Manual process documentation, Technical delivery, Platform strategy, Git, Integration patterns, Communication, Data modeling, MS Office / VS Code, Prioritization under change, Stakeholder management, "Test automation (Playwright, Bruno)", Secure coding]
+    technologies: [".NET Framework 4.5 → .NET 10", AngularJS → Next.js, SQL Server → PostgreSQL, EC2 → CloudFront + Lambda + OpenNext, SQL Jobs → Linux (crontab), Terraform, Production software engineering, Vendor partnership, Enterprise architecture, Working without source control, Manual process documentation, Technical delivery, Platform strategy, Git, Integration patterns, Communication, Data modeling, MS Office / VS Code, Prioritization under change, Stakeholder management, "Test automation (Playwright, Bruno)", Secure coding, SQL Server]
 
   - name: Principal Financial Group
     position: Contract Senior Software Engineer
@@ -243,7 +243,7 @@ work:
         tags: [delivery]
       - text: Set up CI/CD in GitHub Actions and supported on-prem-to-AWS migrations using Lambda and SNS.
         tags: [architecture]
-    technologies: [Enterprise architecture, Manual process documentation, Technical delivery, Platform strategy, Git, Integration patterns, Communication, MS Office / VS Code, Secure coding]
+    technologies: [Enterprise architecture, Manual process documentation, Technical delivery, Platform strategy, Git, Integration patterns, Communication, MS Office / VS Code, Secure coding, SQL Server]
 
   - name: Wellabe, Inc.
     position: Software Engineer 3
@@ -261,7 +261,7 @@ work:
       - text: Reengineered CI/CD to increase developer throughput and added test-coverage requirements.
         tags: [delivery]
       - text: Improved business-critical daily batch programs and built a department wiki to centralize documentation.
-    technologies: [Enterprise architecture, Manual process documentation, Technical delivery, Platform strategy, Git, Integration patterns, Communication, Data modeling, MS Office / VS Code, Stakeholder management, Secure coding]
+    technologies: [Enterprise architecture, Manual process documentation, Technical delivery, Platform strategy, Git, Integration patterns, Communication, Data modeling, MS Office / VS Code, Stakeholder management, Secure coding, SQL Server]
 
   - name: Far Reach Inc.
     position: Contract Senior Software Developer
@@ -271,7 +271,7 @@ work:
     summary: >-
       Built full-stack features for a homegrown ERP system with Angular, RxJS, .NET, and SQL Server on Azure, using
       ASP.NET Boilerplate, PrimeNG, and Bootstrap, and upgraded the company's internal .NET applications.
-    technologies: [Enterprise architecture, Technical delivery, Platform strategy, Git, Integration patterns, Communication, Data modeling, MS Office / VS Code, Secure coding]
+    technologies: [Enterprise architecture, Technical delivery, Platform strategy, Git, Integration patterns, Communication, Data modeling, MS Office / VS Code, Secure coding, SQL Server]
 
   - name: Hy-Vee, Inc.
     position: Software Engineer
@@ -291,7 +291,7 @@ work:
         tags: [delivery, leadership]
       - text: Cut CI/CD build times by 50%+.
         tags: [delivery]
-    technologies: [Enterprise architecture, Manual process documentation, Technical delivery, Git, Integration patterns, Communication, Data modeling, MS Office / VS Code, Prioritization under change, Stakeholder management, "Test automation (Playwright, Bruno)", Secure coding]
+    technologies: [Enterprise architecture, Manual process documentation, Technical delivery, Git, Integration patterns, Communication, Data modeling, MS Office / VS Code, Prioritization under change, Stakeholder management, "Test automation (Playwright, Bruno)", Secure coding, SQL Server]
 
   - name: Stine Seed, Inc.
     position: Software Developer
@@ -311,7 +311,7 @@ work:
     summary: >-
       Integrated a new third-party ERP with existing WMS and POS systems, building pub/sub message pathways and
       failover on IBM MQ, with a Razor Pages, jQuery, and Bootstrap frontend on .NET Framework APIs.
-    technologies: [BizTalk migration, Manual process documentation, Git, Integration patterns, Communication, MS Office / VS Code]
+    technologies: [BizTalk migration, Manual process documentation, Git, Integration patterns, Communication, MS Office / VS Code, SQL Server]
 
   - name: UPS
     position: Package Handler → Local Sort Supervisor → Package Center Supervisor
