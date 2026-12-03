@@ -20,6 +20,8 @@ export type Job = {
   roles?: Role[];
 };
 export type Download = { ext: string; bytes: number };
+/** A photo on the About page: `file` is its name in apps/web/src/content/photos.json (made by `npm run photos`). */
+export type AboutPhoto = { file: string; alt: string; position?: string; caption?: string };
 export type Variant = {
   cfg: { file: string; label: string; headline: string; summary: string; intro: string };
   basics: {
@@ -45,16 +47,17 @@ export const site = content as unknown as {
   impact: { value: string; label: string }[];
   about: {
     tagline: string;
-    beyond: { title: string; text: string }[];
-    projects: { name: string; url: string; linkLabel?: string; source?: string; text: string }[];
+    beyond: { title: string; text: string; photo?: AboutPhoto; more?: AboutPhoto[] }[];
+    projects: { name: string; url: string; linkLabel?: string; source?: string; text: string; photo?: AboutPhoto }[];
   };
   variants: Record<VariantId, Variant>;
 };
 
-export const VARIANTS: { id: VariantId; href: string; label: string; short: string }[] = [
-  { id: "base", href: "/", label: "Complete", short: "Complete" },
-  { id: "manager", href: "/manager", label: "Engineering Manager", short: "Manager" },
-  { id: "lead", href: "/lead", label: "Lead Engineer", short: "Lead" },
+// One name per version everywhere on the site, matching the resume titles in data/variants.yaml.
+export const VARIANTS: { id: VariantId; href: string; label: string; blurb: string }[] = [
+  { id: "base", href: "/", label: "Complete", blurb: "Everything: every job, skill, and project." },
+  { id: "manager", href: "/manager", label: "Engineering Manager", blurb: "Leading people: hiring, mentoring, strategy, and delivery." },
+  { id: "lead", href: "/lead", label: "Lead Software Engineer", blurb: "Hands-on: architecture, modernization, and shipping." },
 ];
 
 export const getVariant = (id: VariantId) => site.variants[id];

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-16",
+  "generatedAt": "2026-12-03",
   "preferences": {
     "workArrangement": "Open to on-site, hybrid, or remote",
     "workAuthorization": "US citizen; no sponsorship required"
@@ -31,7 +31,22 @@
     "beyond": [
       {
         "title": "Husband & father",
-        "text": "First and foremost, I'm a husband to the best, most beautiful, smart, and funny wife I could have met, and a father to a wonderful, spunky, and frightfully intelligent boy. When he's awake, I try to spend as much time as I can with him: watching him grow, feeding him strawberries, and playing piano together."
+        "text": "First and foremost, I'm a husband to the best, most beautiful, smart, and funny wife I could have met, and a father to a wonderful, spunky, and frightfully intelligent boy. When he's awake, I try to spend as much time as I can with him: watching him grow, feeding him strawberries, and playing piano together.",
+        "photo": {
+          "file": "family",
+          "alt": "Ryan, his wife, and their baby son smiling together in front of a world map."
+        },
+        "more": [
+          {
+            "file": "wedding",
+            "alt": "Ryan and his wife on their wedding day, nose to nose and making faces at each other."
+          },
+          {
+            "file": "laugh",
+            "alt": "Ryan's son laughing in his mom's arms.",
+            "position": "50% 22%"
+          }
+        ]
       },
       {
         "title": "Gaming",
@@ -410,6 +425,12 @@
             },
             {
               "name": "Secure programming"
+            },
+            {
+              "name": "Test automation (Playwright, Bruno)"
+            },
+            {
+              "name": "Secure coding"
             }
           ]
         },
@@ -660,7 +681,9 @@
             "Data modeling",
             "MS Office / VS Code",
             "Prioritization under change",
-            "Stakeholder management"
+            "Stakeholder management",
+            "Test automation (Playwright, Bruno)",
+            "Secure coding"
           ]
         },
         {
@@ -696,7 +719,9 @@
             "Data modeling",
             "MS Office / VS Code",
             "Prioritization under change",
-            "Stakeholder management"
+            "Stakeholder management",
+            "Test automation (Playwright, Bruno)",
+            "Secure coding"
           ]
         },
         {
@@ -718,7 +743,8 @@
             "Git",
             "Integration patterns",
             "Communication",
-            "MS Office / VS Code"
+            "MS Office / VS Code",
+            "Secure coding"
           ]
         },
         {
@@ -745,7 +771,8 @@
             "Communication",
             "Data modeling",
             "MS Office / VS Code",
-            "Stakeholder management"
+            "Stakeholder management",
+            "Secure coding"
           ]
         },
         {
@@ -763,7 +790,8 @@
             "Integration patterns",
             "Communication",
             "Data modeling",
-            "MS Office / VS Code"
+            "MS Office / VS Code",
+            "Secure coding"
           ],
           "highlights": []
         },
@@ -789,7 +817,9 @@
             "Data modeling",
             "MS Office / VS Code",
             "Prioritization under change",
-            "Stakeholder management"
+            "Stakeholder management",
+            "Test automation (Playwright, Bruno)",
+            "Secure coding"
           ]
         },
         {
@@ -807,7 +837,8 @@
             "Communication",
             "Data modeling",
             "MS Office / VS Code",
-            "Prioritization under change"
+            "Prioritization under change",
+            "Secure coding"
           ],
           "highlights": []
         },
@@ -1092,6 +1123,20 @@
           "Brownells, Inc."
         ],
         "Secure programming": [],
+        "Test automation (Playwright, Bruno)": [
+          "Source Allies",
+          "Patient Preferred Financial Services",
+          "Hy-Vee, Inc."
+        ],
+        "Secure coding": [
+          "Source Allies",
+          "Patient Preferred Financial Services",
+          "Principal Financial Group",
+          "Wellabe, Inc.",
+          "Far Reach Inc.",
+          "Hy-Vee, Inc.",
+          "Stine Seed, Inc."
+        ],
         "JetBrains IDEs": [],
         "Visual Studio / VS Code": [
           "Source Allies",
@@ -1246,24 +1291,20 @@
         "file": "Ryan Jensen - Resume",
         "formats": [
           {
-            "ext": "pdf",
-            "bytes": 101526
-          },
-          {
             "ext": "docx",
-            "bytes": 15068
+            "bytes": 15113
           },
           {
             "ext": "md",
-            "bytes": 10570
+            "bytes": 10838
           },
           {
             "ext": "json",
-            "bytes": 14289
+            "bytes": 14577
           },
           {
             "ext": "toml",
-            "bytes": 12002
+            "bytes": 12274
           }
         ]
       }
@@ -1644,7 +1685,9 @@
             "Data modeling",
             "MS Office / VS Code",
             "Prioritization under change",
-            "Stakeholder management"
+            "Stakeholder management",
+            "Test automation (Playwright, Bruno)",
+            "Secure coding"
           ]
         },
         {
@@ -1680,7 +1723,9 @@
             "Data modeling",
             "MS Office / VS Code",
             "Prioritization under change",
-            "Stakeholder management"
+            "Stakeholder management",
+            "Test automation (Playwright, Bruno)",
+            "Secure coding"
           ]
         },
         {
@@ -1702,7 +1747,8 @@
             "Git",
             "Integration patterns",
             "Communication",
-            "MS Office / VS Code"
+            "MS Office / VS Code",
+            "Secure coding"
           ]
         },
         {
@@ -1729,7 +1775,8 @@
             "Communication",
             "Data modeling",
             "MS Office / VS Code",
-            "Stakeholder management"
+            "Stakeholder management",
+            "Secure coding"
           ]
         },
         {
@@ -1747,7 +1794,8 @@
             "Integration patterns",
             "Communication",
             "Data modeling",
-            "MS Office / VS Code"
+            "MS Office / VS Code",
+            "Secure coding"
           ],
           "highlights": []
         },
@@ -1773,7 +1821,9 @@
             "Data modeling",
             "MS Office / VS Code",
             "Prioritization under change",
-            "Stakeholder management"
+            "Stakeholder management",
+            "Test automation (Playwright, Bruno)",
+            "Secure coding"
           ]
         },
         {
@@ -1791,7 +1841,8 @@
             "Communication",
             "Data modeling",
             "MS Office / VS Code",
-            "Prioritization under change"
+            "Prioritization under change",
+            "Secure coding"
           ],
           "highlights": []
         },
@@ -2130,24 +2181,20 @@
         "file": "Ryan Jensen - Software Engineering Manager",
         "formats": [
           {
-            "ext": "pdf",
-            "bytes": 98808
-          },
-          {
             "ext": "docx",
-            "bytes": 14764
+            "bytes": 14795
           },
           {
             "ext": "md",
-            "bytes": 10166
+            "bytes": 10382
           },
           {
             "ext": "json",
-            "bytes": 13353
+            "bytes": 13569
           },
           {
             "ext": "toml",
-            "bytes": 11454
+            "bytes": 11670
           }
         ]
       }
@@ -2511,6 +2558,12 @@
             },
             {
               "name": "Secure programming"
+            },
+            {
+              "name": "Test automation (Playwright, Bruno)"
+            },
+            {
+              "name": "Secure coding"
             }
           ]
         },
@@ -2761,7 +2814,9 @@
             "Data modeling",
             "MS Office / VS Code",
             "Prioritization under change",
-            "Stakeholder management"
+            "Stakeholder management",
+            "Test automation (Playwright, Bruno)",
+            "Secure coding"
           ]
         },
         {
@@ -2797,7 +2852,9 @@
             "Data modeling",
             "MS Office / VS Code",
             "Prioritization under change",
-            "Stakeholder management"
+            "Stakeholder management",
+            "Test automation (Playwright, Bruno)",
+            "Secure coding"
           ]
         },
         {
@@ -2819,7 +2876,8 @@
             "Git",
             "Integration patterns",
             "Communication",
-            "MS Office / VS Code"
+            "MS Office / VS Code",
+            "Secure coding"
           ]
         },
         {
@@ -2846,7 +2904,8 @@
             "Communication",
             "Data modeling",
             "MS Office / VS Code",
-            "Stakeholder management"
+            "Stakeholder management",
+            "Secure coding"
           ]
         },
         {
@@ -2864,7 +2923,8 @@
             "Integration patterns",
             "Communication",
             "Data modeling",
-            "MS Office / VS Code"
+            "MS Office / VS Code",
+            "Secure coding"
           ],
           "highlights": []
         },
@@ -2890,7 +2950,9 @@
             "Data modeling",
             "MS Office / VS Code",
             "Prioritization under change",
-            "Stakeholder management"
+            "Stakeholder management",
+            "Test automation (Playwright, Bruno)",
+            "Secure coding"
           ]
         },
         {
@@ -2908,7 +2970,8 @@
             "Communication",
             "Data modeling",
             "MS Office / VS Code",
-            "Prioritization under change"
+            "Prioritization under change",
+            "Secure coding"
           ],
           "highlights": []
         },
@@ -3145,6 +3208,20 @@
           "Brownells, Inc."
         ],
         "Secure programming": [],
+        "Test automation (Playwright, Bruno)": [
+          "Source Allies",
+          "Patient Preferred Financial Services",
+          "Hy-Vee, Inc."
+        ],
+        "Secure coding": [
+          "Source Allies",
+          "Patient Preferred Financial Services",
+          "Principal Financial Group",
+          "Wellabe, Inc.",
+          "Far Reach Inc.",
+          "Hy-Vee, Inc.",
+          "Stine Seed, Inc."
+        ],
         "JetBrains IDEs": [],
         "Visual Studio / VS Code": [
           "Source Allies",
@@ -3296,24 +3373,20 @@
         "file": "Ryan Jensen - Lead Software Engineer",
         "formats": [
           {
-            "ext": "pdf",
-            "bytes": 87315
-          },
-          {
             "ext": "docx",
-            "bytes": 14648
+            "bytes": 14695
           },
           {
             "ext": "md",
-            "bytes": 9642
+            "bytes": 9910
           },
           {
             "ext": "json",
-            "bytes": 13304
+            "bytes": 13592
           },
           {
             "ext": "toml",
-            "bytes": 11105
+            "bytes": 11377
           }
         ]
       }

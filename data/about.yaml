@@ -7,6 +7,11 @@ beyond:
       First and foremost, I'm a husband to the best, most beautiful, smart, and funny wife I could have met, and a
       father to a wonderful, spunky, and frightfully intelligent boy. When he's awake, I try to spend as much time as
       I can with him: watching him grow, feeding him strawberries, and playing piano together.
+    # Photos come from `npm run photos` (originals in the gitignored private/photos/). Ryan: review the alt text.
+    photo: { file: family, alt: "Ryan, his wife, and their baby son smiling together in front of a world map." }
+    more:
+      - { file: wedding, alt: "Ryan and his wife on their wedding day, nose to nose and making faces at each other." }
+      - { file: laugh, alt: "Ryan's son laughing in his mom's arms.", position: "50% 22%" }
   - title: Gaming
     text: >-
       I've always been a gamer. It's how I unwind, and honestly, it's part of what got me into software in the first

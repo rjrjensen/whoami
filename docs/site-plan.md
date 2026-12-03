@@ -40,7 +40,7 @@ The site reads like a storybook: each section is its own page (Home, Experience,
 
 `/about`: who Ryan is outside work. Hiring managers hire people, and this is where the "would I enjoy working with him?" question gets answered.
 
-- **Family:** a short paragraph. Keep children's names, faces, schools, and ages off the public web; a photo from behind or at a distance tells the story without identifying them.
+- **Family:** a short paragraph. Keep children's names, schools, and ages off the public web (photo file names included). Ryan decided on 2026-12-02 that family photos may show his son's face.
 - **Hobbies and interests:** each with a photo.
 - **Personal projects:** what, why, and what he learned, with links to code. These double as evidence for skills.
 - **Currently learning:** pulled from the skills radar (below). It shows growth in progress.

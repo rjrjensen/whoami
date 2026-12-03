@@ -2,16 +2,24 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useEffect, useRef } from "react";
 import { pageHref, PAGES, parsePath, turnType, type PageId } from "@/lib/pages";
 import { VARIANTS } from "@/lib/resume";
 import { MobileMenu } from "./mobile-menu";
 
 const NAV = PAGES.filter((p) => p.id !== "home");
+const VERSION_MENU = "version-menu";
 
 // Lives in the root layout so it stays mounted (and still) while pages turn below it. On pages outside the book
 // (e.g. 404), links are plain navigations.
 export function SiteHeader({ name }: { name: string }) {
-  const { variant, page } = parsePath(usePathname());
+  const pathname = usePathname();
+  const { variant, page } = parsePath(pathname);
+  const menu = useRef<HTMLDivElement>(null);
+  // The header stays mounted across page turns, so close the version menu after each navigation.
+  useEffect(() => {
+    if (menu.current?.matches(":popover-open")) menu.current.hidePopover();
+  }, [pathname]);
   const turn = (to: PageId) => (page && page !== to ? [turnType(page, to)] : undefined);
   const links = NAV.map((n) => ({
     ...n,
@@ -37,7 +45,7 @@ export function SiteHeader({ name }: { name: string }) {
           href={pageHref(variant, "home")}
           transitionTypes={turn("home")}
           aria-current={page === "home" ? "page" : undefined}
-          className="font-display text-xl tracking-tight"
+          className="flex min-h-11 items-center font-display text-xl tracking-tight"
         >
           {name}
         </Link>
@@ -49,7 +57,7 @@ export function SiteHeader({ name }: { name: string }) {
                   href={n.href}
                   transitionTypes={n.types}
                   aria-current={n.current ? "page" : undefined}
-                  className={`rounded-md px-3 py-2 transition-colors hover:bg-surface-2 hover:text-ink ${n.current ? "bg-surface-2 text-ink" : "text-muted"}`}
+                  className={`flex min-h-11 items-center rounded-md px-3 transition-colors hover:bg-surface-2 hover:text-ink ${n.current ? "bg-surface-2 text-ink" : "text-muted"}`}
                 >
                   {n.label}
                 </Link>
@@ -57,21 +65,47 @@ export function SiteHeader({ name }: { name: string }) {
             ))}
           </ul>
         </nav>
-        <nav aria-label="Switch resume version" className="hidden lg:block">
-          <ul className="flex gap-0.5 rounded-full border border-line bg-surface p-0.5 text-xs">
-            {versions.map((o) => (
-              <li key={o.id}>
-                <Link
-                  {...versionLink(o)}
-                  className={`flex min-h-8 items-center rounded-full px-2.5 transition-colors ${o.current ? "bg-accent text-accent-ink" : "text-muted hover:bg-surface-2 hover:text-ink"}`}
-                >
-                  {o.short}
-                  {!o.current && <span className="sr-only"> version of this page</span>}
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </nav>
+        <div className="hidden lg:block">
+          <button
+            type="button"
+            popoverTarget={VERSION_MENU}
+            className="flex min-h-11 items-center gap-2 rounded-full border border-line bg-surface pl-4 pr-3 text-sm transition-colors hover:border-accent"
+          >
+            <span className="font-mono text-[0.65rem] uppercase tracking-[0.16em] text-muted">Viewing as</span>
+            <span className="font-medium">{versions.find((o) => o.current)!.label}</span>
+            <svg aria-hidden="true" viewBox="0 0 12 12" className="size-3 text-muted">
+              <path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
+          </button>
+          {/* Top-layer popover: closes on Escape or a click outside, and after each navigation (below). Pinned under the
+              header's right edge, which sits on the max-w-6xl container. */}
+          <div
+            id={VERSION_MENU}
+            ref={menu}
+            popover="auto"
+            className="fixed inset-auto right-[max(1rem,calc((100vw-72rem)/2+1.5rem))] top-[4.5rem] m-0 w-80 rounded-2xl border border-line bg-surface p-2 text-ink shadow-xl"
+          >
+            <nav aria-label="Switch resume version">
+              <p className="px-3 pb-1 pt-2 font-mono text-[0.65rem] uppercase tracking-[0.16em] text-muted">Show this page as</p>
+              <ul>
+                {versions.map((o) => (
+                  <li key={o.id}>
+                    <Link
+                      {...versionLink(o)}
+                      className={`block rounded-xl px-3 py-2.5 transition-colors hover:bg-surface-2 ${o.current ? "bg-accent-soft" : ""}`}
+                    >
+                      <span className="flex items-center justify-between gap-3 font-medium">
+                        {o.label}
+                        {o.current && <span className="font-mono text-[0.65rem] uppercase tracking-[0.16em] text-accent">Viewing</span>}
+                      </span>
+                      <span className="mt-0.5 block text-sm text-muted">{o.blurb}</span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          </div>
+        </div>
         <MobileMenu>
           <div className="absolute right-0 mt-2 w-56 rounded-lg border border-line bg-surface p-2 shadow-lg">
             <nav aria-label="Pages">
