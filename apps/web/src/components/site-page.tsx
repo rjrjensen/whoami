@@ -27,7 +27,7 @@ export function SitePage({ variant, page }: { variant: VariantId; page: PageId }
             {page === "experience" && <Experience variant={v} />}
             {page === "skills" && (
               <>
-                <Skills variant={v} experienceHref={pageHref(variant, "experience")} />
+                <Skills variant={v} experienceHref={pageHref(variant, "experience")} aboutHref={pageHref(variant, "about")} />
                 <Education variant={v} />
               </>
             )}

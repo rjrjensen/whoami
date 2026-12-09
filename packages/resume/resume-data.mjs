@@ -48,6 +48,22 @@ export function resolve(v, { includePhone = true } = {}) {
   };
 }
 
+// Whether `text` mentions a skill: "React / Next.js" matches either name, "(Core)" is ignored, case-insensitive whole words.
+const escapeRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+export function mentions(name, text) {
+  const names = name.split("/").map((n) => n.replace(/\(.*?\)/g, "").trim()).filter(Boolean);
+  return names.some((n) => new RegExp(`(^|[^\\w.#])${escapeRe(n)}(?![\\w#])`, "i").test(text));
+}
+
+// The job's own words, without its technologies list.
+export const jobProse = (w) => [w.position, w.summary, ...(w.highlights ?? []), ...(w.roles ?? []).flatMap((r) => r.highlights)].join(" ");
+
+// The "Technologies:" line on the printed resumes leaves out what the job's text already says, and ways of working
+// (the Project Management and Leadership groups), matching the job cards on the site. The site keeps the full list,
+// since that's what links skills to jobs.
+const WAYS_OF_WORKING = new Set(resume.skills.filter((g) => ["Project Management", "Leadership"].includes(g.name)).flatMap((g) => g.keywords.map((k) => k.name)));
+export const printedTechnologies = (w) => (w.technologies ?? []).filter((t) => !WAYS_OF_WORKING.has(t) && !mentions(t, jobProse(w)));
+
 export const educationLine = (e) => ({
   degree: e.studyType === "Coursework" ? `${e.area} coursework` : `${e.studyType} ${e.area}`,
   where: [e.institution, e.location].filter(Boolean).join(", "),

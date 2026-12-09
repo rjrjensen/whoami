@@ -5,23 +5,23 @@
     "formats": [
       {
         "ext": "pdf",
-        "bytes": 101526
+        "bytes": 147204
       },
       {
         "ext": "docx",
-        "bytes": 15068
+        "bytes": 15409
       },
       {
         "ext": "md",
-        "bytes": 10570
+        "bytes": 11520
       },
       {
         "ext": "json",
-        "bytes": 14289
+        "bytes": 15396
       },
       {
         "ext": "toml",
-        "bytes": 12002
+        "bytes": 13027
       }
     ]
   },
@@ -31,23 +31,23 @@
     "formats": [
       {
         "ext": "pdf",
-        "bytes": 98808
+        "bytes": 143006
       },
       {
         "ext": "docx",
-        "bytes": 14764
+        "bytes": 15101
       },
       {
         "ext": "md",
-        "bytes": 10166
+        "bytes": 11075
       },
       {
         "ext": "json",
-        "bytes": 13353
+        "bytes": 14389
       },
       {
         "ext": "toml",
-        "bytes": 11454
+        "bytes": 12432
       }
     ]
   },
@@ -57,23 +57,23 @@
     "formats": [
       {
         "ext": "pdf",
-        "bytes": 87315
+        "bytes": 127214
       },
       {
         "ext": "docx",
-        "bytes": 14648
+        "bytes": 14990
       },
       {
         "ext": "md",
-        "bytes": 9642
+        "bytes": 10623
       },
       {
         "ext": "json",
-        "bytes": 13304
+        "bytes": 14442
       },
       {
         "ext": "toml",
-        "bytes": 11105
+        "bytes": 12161
       }
     ]
   }

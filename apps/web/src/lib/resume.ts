@@ -3,7 +3,7 @@ import content from "@/content/resume.json";
 
 export type VariantId = "base" | "manager" | "lead";
 
-export type Keyword = { name: string; proficient?: boolean };
+export type Keyword = { name: string; proficient?: boolean; exact?: boolean };
 export type SkillGroup = { name: string; keywords: Keyword[] };
 export type Role = { position: string; startDate: string; endDate?: string; highlights: string[] };
 export type Job = {
@@ -38,6 +38,10 @@ export type Variant = {
   education: { institution: string; studyType: string; area: string; location?: string; startDate?: string; endDate: string }[];
   certificates: { name: string; issuer?: string; date?: string }[];
   evidence: Record<string, string[]>;
+  /** Skill → schools where it was studied ("Studied at"). */
+  studied: Record<string, string[]>;
+  /** Skill → About page entries (the home lab) where it's used. */
+  lab: Record<string, string[]>;
   downloads: { label: string; file: string; formats: Download[] };
 };
 
@@ -81,10 +85,12 @@ export const FORMAT_LABELS: Record<string, { name: string; hint: string }> = {
 
 export const downloadHref = (id: VariantId, file: string, ext: string) => `/downloads/${id}/${encodeURIComponent(file)}.${ext}`;
 
-// Software experience starts at Brownells (January 2018). Measured at build time so pages stay static.
+// Professional software work starts at Brownells (counted from January 2018), plus three years of freelance work
+// (2010 to 2013) before UPS. Measured at build time so pages stay static.
+const FREELANCE_YEARS = 3;
 export const yearsOfSoftware = () => {
   const ms = new Date(site.generatedAt).getTime() - new Date("2018-01-01").getTime();
-  return Math.floor(ms / (365.25 * 24 * 3600 * 1000));
+  return Math.floor(ms / (365.25 * 24 * 3600 * 1000)) + FREELANCE_YEARS;
 };
 
 export const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
