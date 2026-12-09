@@ -1,7 +1,9 @@
 import Link from "next/link";
 import { slug, type Variant } from "@/lib/resume";
 
-export function Skills({ variant, experienceHref }: { variant: Variant; experienceHref: string }) {
+// "Used at" links jobs; schools ("Studied at") and the home lab on the About page are listed separately, so a reviewer
+// can tell coursework and hobby use from paid work.
+export function Skills({ variant, experienceHref, aboutHref }: { variant: Variant; experienceHref: string; aboutHref: string }) {
   return (
     <section id="skills" aria-labelledby="skills-title" className="border-y border-line bg-surface">
       <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6">
@@ -23,6 +25,8 @@ export function Skills({ variant, experienceHref }: { variant: Variant; experien
                 {group.keywords.map((k) => {
                   const id = `skill-${slug(group.name)}-${slug(k.name)}`;
                   const jobs = variant.evidence[k.name] ?? [];
+                  const schools = variant.studied[k.name] ?? [];
+                  const lab = (variant.lab[k.name] ?? []).length > 0;
                   return (
                     <li key={k.name}>
                       <button
@@ -47,7 +51,7 @@ export function Skills({ variant, experienceHref }: { variant: Variant; experien
                           {k.name}
                           {k.proficient && <span className="ml-2 rounded-full bg-accent-soft px-2 py-0.5 text-xs font-medium text-accent">Proficient</span>}
                         </p>
-                        {jobs.length > 0 ? (
+                        {jobs.length > 0 && (
                           <>
                             <p className="mt-3 text-sm text-muted">Used at:</p>
                             <ul className="mt-1.5 space-y-1">
@@ -60,9 +64,29 @@ export function Skills({ variant, experienceHref }: { variant: Variant; experien
                               ))}
                             </ul>
                           </>
-                        ) : (
-                          <p className="mt-3 text-sm text-muted">Ask me where I&rsquo;ve used this.</p>
                         )}
+                        {schools.length > 0 && (
+                          <>
+                            <p className="mt-3 text-sm text-muted">Studied at:</p>
+                            <ul className="mt-1.5 space-y-1">
+                              {schools.map((sc) => (
+                                <li key={sc}>
+                                  <a href="#education" className="text-accent underline-offset-4 hover:underline">
+                                    {sc}
+                                  </a>
+                                </li>
+                              ))}
+                            </ul>
+                          </>
+                        )}
+                        {lab && (
+                          <p className="mt-3 text-sm">
+                            <Link href={aboutHref} transitionTypes={["page-forward"]} className="text-accent underline-offset-4 hover:underline">
+                              In my home lab
+                            </Link>
+                          </p>
+                        )}
+                        {jobs.length === 0 && schools.length === 0 && !lab && <p className="mt-3 text-sm text-muted">Ask me where I&rsquo;ve used this.</p>}
                         <button type="button" popoverTarget={id} popoverTargetAction="hide" className="mt-4 min-h-11 rounded-full border border-line px-4 text-sm hover:bg-surface-2">
                           Close
                         </button>

@@ -20,10 +20,10 @@ describe("judge", () => {
   });
 
   it("downgrades a demonstrated claim with no evidence to transferable when a related skill exists", () => {
-    const item = judge(req({ relatedSkills: ["JavaScript"] }), match(), undefined); // JavaScript has no jobs in the record
+    const item = judge(req({ relatedSkills: ["HTMX"] }), match(), undefined); // HTMX is home lab only: no jobs in the record
     expect(item.status).toBe("transferable");
     expect(item.inferred).toBe(true);
-    expect(item.reason).toContain("JavaScript");
+    expect(item.reason).toContain("HTMX");
   });
 
   it("downgrades a demonstrated claim with nothing to point at to unconfirmed", () => {

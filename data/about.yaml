@@ -24,6 +24,8 @@ beyond:
     text: >-
       I run my own home lab and love experimenting with infrastructure, self-hosting, and networking, and generally
       seeing how things work under the hood. If it has a config file, I'm going to mess with it.
+    # Skills used here: shown as "In my home lab" on the Skills page (exact skill names from resume.yaml).
+    skills: [HTMX, MySQL, Docker, Kubernetes, Linux (cron), Terraform]
 
 projects:
   - name: Marbles

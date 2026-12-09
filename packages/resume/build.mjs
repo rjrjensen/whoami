@@ -6,7 +6,7 @@ import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync, statSync } 
 import { parse } from "yaml";
 import { execFileSync } from "node:child_process";
 import { stringify as toToml } from "smol-toml";
-import { root, variants, preferences, impact, resolve, range, educationLine } from "./resume-data.mjs";
+import { root, variants, preferences, impact, resolve, range, educationLine, mentions, jobProse, printedTechnologies } from "./resume-data.mjs";
 import { toDocx } from "./docx.mjs";
 
 function toMarkdown({ basics, skills, work, education, certificates }) {
@@ -27,7 +27,7 @@ function toMarkdown({ basics, skills, work, education, certificates }) {
     for (const r of w.roles ?? []) {
       out.push(`**${r.position}** (${range(r.startDate, r.endDate)})`, "", ...r.highlights.map((h) => `- ${h}`), "");
     }
-    if (w.technologies) out.push(`**Technologies:** ${w.technologies.join(", ")}`, "");
+    if (printedTechnologies(w).length) out.push(`**Technologies:** ${printedTechnologies(w).join(", ")}`, "");
     if (w.note && !w.endDate) out.push(`**Note:** ${w.note}`, "");
   }
 
@@ -48,9 +48,11 @@ function toJsonResume({ basics, skills, work, education, certificates }) {
     work: work.map(({ variants, technologies, roles, note, ...w }) => ({
       ...w,
       highlights: [...w.highlights, ...(roles ?? []).flatMap((r) => r.highlights.map((h) => `${r.position}: ${h}`))],
-      ...(technologies ? { summary: `${w.summary ?? ""}\n\nTechnologies: ${technologies.join(", ")}`.trim() } : {}),
+      ...(printedTechnologies({ ...w, roles, technologies }).length
+        ? { summary: `${w.summary ?? ""}\n\nTechnologies: ${printedTechnologies({ ...w, roles, technologies }).join(", ")}`.trim() }
+        : {}),
     })),
-    education,
+    education: education.map(({ skills, ...e }) => e),
     certificates,
     skills: skills.map((s) => ({ name: s.name, keywords: s.keywords.map((k) => k.name) })),
   };
@@ -67,20 +69,25 @@ const targets = {
 };
 const { out, includePhone } = targets[target] ?? (() => { throw new Error(`Unknown target "${target}". Use: ${Object.keys(targets).join(", ")}`); })();
 
-// Which jobs mention a skill, for "skills with evidence". "React / Next.js" matches either name; "(Core)" is ignored.
-const escapeRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+// Which jobs mention a skill, for "skills with evidence" ("Used at" on the Skills page). A keyword marked `exact` links
+// only jobs that list it in technologies, so ".NET (Core)" doesn't match every job that says ".NET".
 function skillEvidence(skills, work) {
-  const jobText = work.map((w) => ({
-    id: w.name,
-    text: [w.position, w.summary, ...w.highlights, ...(w.technologies ?? []), ...(w.roles ?? []).flatMap((r) => r.highlights)].join(" "),
-  }));
   const evidence = {};
   for (const s of skills) for (const k of s.keywords) {
-    const names = k.name.split("/").map((n) => n.replace(/\(.*?\)/g, "").trim()).filter(Boolean);
-    const res = names.map((n) => new RegExp(`(^|[^\\w.#])${escapeRe(n)}(?![\\w#])`, "i"));
-    evidence[k.name] = jobText.filter((j) => res.some((re) => re.test(j.text))).map((j) => j.id);
+    evidence[k.name] = work
+      .filter((w) => (w.technologies ?? []).includes(k.name) || (!k.exact && mentions(k.name, [jobProse(w), ...(w.technologies ?? [])].join(" "))))
+      .map((w) => w.name);
   }
   return evidence;
+}
+
+// Non-job sources a skill can point to: schools ("Studied at") and the About page's home lab ("In my home lab").
+function otherEvidence(education, about) {
+  const studied = {};
+  const lab = {};
+  for (const e of education) for (const k of e.skills ?? []) (studied[k] ??= []).push(e.institution);
+  for (const b of about.beyond) for (const k of b.skills ?? []) (lab[k] ??= []).push(b.title);
+  return { studied, lab };
 }
 
 // Catch text cut short by YAML (e.g. an unquoted " #" starts a comment): every summary and bullet must end in punctuation.
@@ -91,6 +98,15 @@ for (const v of Object.keys(variants)) {
   if (bad.length) throw new Error(`Text in data/resume.yaml looks truncated (no ending punctuation):\n  ${bad.join("\n  ")}`);
 }
 
+// Without LibreOffice the PDFs can't be rebuilt. Keep the existing ones (out of date, with a warning) rather than
+// dropping PDF from the site's downloads; CI rebuilds them (.github/workflows/resume-answers.yml).
+const keptPdfs = new Map();
+if (!hasSoffice) {
+  for (const v of Object.keys(variants)) {
+    const pdf = `${out}/${v}/${variants[v].file}.pdf`;
+    if (existsSync(pdf)) keptPdfs.set(pdf, readFileSync(pdf));
+  }
+}
 rmSync(out, { recursive: true, force: true });
 const manifest = {};
 const about = parse(readFileSync(`${root}data/about.yaml`, "utf8"));
@@ -107,13 +123,16 @@ for (const v of Object.keys(variants)) {
   writeFileSync(`${base}.docx`, await toDocx(r));
   const formats = ["pdf", "docx", "md", "json", "toml"];
   if (hasSoffice) execFileSync("soffice", ["--headless", "--convert-to", "pdf", "--outdir", dir, `${base}.docx`], { stdio: "ignore" });
-  else formats.shift(), console.warn("soffice not found: skipped PDF");
+  else if (keptPdfs.has(`${base}.pdf`)) {
+    writeFileSync(`${base}.pdf`, keptPdfs.get(`${base}.pdf`));
+    console.warn(`soffice not found: kept the existing ${v} PDF, which doesn't reflect this build`);
+  } else console.warn(`soffice not found: no ${v} PDF`);
   manifest[v] = {
     label: r.cfg.label,
     file: r.cfg.file,
     formats: formats.filter((f) => existsSync(`${base}.${f}`)).map((f) => ({ ext: f, bytes: statSync(`${base}.${f}`).size })),
   };
-  siteContent.variants[v] = { ...r, evidence: skillEvidence(r.skills, r.work), downloads: manifest[v] };
+  siteContent.variants[v] = { ...r, evidence: skillEvidence(r.skills, r.work), ...otherEvidence(r.education, about), downloads: manifest[v] };
   console.log(`built ${v} -> ${dir}`);
 }
 writeFileSync(`${out}/manifest.json`, JSON.stringify(manifest, null, 2) + "\n");

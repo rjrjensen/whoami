@@ -3,7 +3,7 @@ import {
   AlignmentType, BorderStyle, Document, ExternalHyperlink, LevelFormat, Packer, Paragraph,
   Tab, TabStopType, TextRun,
 } from "docx";
-import { educationLine, range } from "./resume-data.mjs";
+import { educationLine, printedTechnologies, range } from "./resume-data.mjs";
 
 const FONT = "Arial"; // metric-identical to Liberation Sans, so local previews match Word
 const ACCENT = "1F3A5F";
@@ -73,7 +73,8 @@ export async function toDocx({ basics, skills, work, education, certificates }) 
       }));
       for (const h of r.highlights) children.push(bullet(h));
     }
-    if (w.technologies) children.push(body([new TextRun({ text: "Technologies: ", bold: true, size: pt(9) }), new TextRun({ text: w.technologies.join(", "), size: pt(9), color: MUTED })], { spacing: { before: 40, after: 0 } }));
+    const tech = printedTechnologies(w);
+    if (tech.length) children.push(body([new TextRun({ text: "Technologies: ", bold: true, size: pt(9) }), new TextRun({ text: tech.join(", "), size: pt(9), color: MUTED })], { spacing: { before: 40, after: 0 } }));
     if (w.note && !w.endDate) children.push(body([new TextRun({ text: w.note, italics: true, size: pt(9), color: MUTED })], { spacing: { before: 20, after: 0 } }));
   }
 

@@ -11,7 +11,15 @@
       "group": "Languages",
       "proficient": true,
       "usedAt": [
-        "Source Allies"
+        "Source Allies",
+        "Patient Preferred Financial Services",
+        "Principal Financial Group",
+        "Wellabe, Inc.",
+        "Far Reach Inc.",
+        "Hy-Vee, Inc.",
+        "Stine Seed, Inc.",
+        "Brownells, Inc.",
+        "Self-employed"
       ]
     },
     {
@@ -21,7 +29,11 @@
       "usedAt": [
         "Source Allies",
         "Patient Preferred Financial Services",
-        "Far Reach Inc."
+        "Principal Financial Group",
+        "Wellabe, Inc.",
+        "Far Reach Inc.",
+        "Hy-Vee, Inc.",
+        "Brownells, Inc."
       ]
     },
     {
@@ -37,21 +49,33 @@
       "group": "Languages",
       "proficient": false,
       "usedAt": [
-        "Source Allies"
+        "Source Allies",
+        "Hy-Vee, Inc."
       ]
     },
     {
       "name": "JavaScript",
       "group": "Languages",
       "proficient": false,
-      "usedAt": []
+      "usedAt": [
+        "Source Allies",
+        "Patient Preferred Financial Services",
+        "Far Reach Inc.",
+        "Hy-Vee, Inc.",
+        "Stine Seed, Inc.",
+        "Brownells, Inc.",
+        "Self-employed"
+      ]
     },
     {
       "name": "TypeScript",
       "group": "Languages",
       "proficient": false,
       "usedAt": [
-        "Source Allies"
+        "Source Allies",
+        "Patient Preferred Financial Services",
+        "Far Reach Inc.",
+        "Stine Seed, Inc."
       ]
     },
     {
@@ -66,25 +90,69 @@
       "name": "HTML",
       "group": "Languages",
       "proficient": false,
-      "usedAt": []
+      "usedAt": [
+        "Source Allies",
+        "Patient Preferred Financial Services",
+        "Wellabe, Inc.",
+        "Far Reach Inc.",
+        "Hy-Vee, Inc.",
+        "Stine Seed, Inc.",
+        "Brownells, Inc.",
+        "Self-employed"
+      ]
     },
     {
       "name": "CSS / Sass / Less",
       "group": "Languages",
       "proficient": false,
-      "usedAt": []
+      "usedAt": [
+        "Source Allies",
+        "Patient Preferred Financial Services",
+        "Wellabe, Inc.",
+        "Far Reach Inc.",
+        "Hy-Vee, Inc.",
+        "Stine Seed, Inc.",
+        "Brownells, Inc.",
+        "Self-employed"
+      ]
     },
     {
       "name": "Bash",
       "group": "Languages",
       "proficient": false,
-      "usedAt": []
+      "usedAt": [
+        "Source Allies",
+        "Patient Preferred Financial Services",
+        "Principal Financial Group",
+        "Wellabe, Inc.",
+        "Far Reach Inc.",
+        "Hy-Vee, Inc.",
+        "Stine Seed, Inc.",
+        "Brownells, Inc."
+      ]
     },
     {
       "name": "PowerShell",
       "group": "Languages",
       "proficient": false,
-      "usedAt": []
+      "usedAt": [
+        "Source Allies",
+        "Patient Preferred Financial Services",
+        "Principal Financial Group",
+        "Wellabe, Inc.",
+        "Far Reach Inc.",
+        "Hy-Vee, Inc.",
+        "Stine Seed, Inc.",
+        "Brownells, Inc."
+      ]
+    },
+    {
+      "name": "Visual Basic (VB.NET)",
+      "group": "Languages",
+      "proficient": false,
+      "usedAt": [
+        "Hy-Vee, Inc."
+      ]
     },
     {
       "name": ".NET (Core)",
@@ -93,8 +161,8 @@
       "usedAt": [
         "Patient Preferred Financial Services",
         "Principal Financial Group",
+        "Wellabe, Inc.",
         "Far Reach Inc.",
-        "Hy-Vee, Inc.",
         "Stine Seed, Inc.",
         "Brownells, Inc."
       ]
@@ -104,8 +172,14 @@
       "group": "Backend Frameworks",
       "proficient": false,
       "usedAt": [
+        "Source Allies",
         "Patient Preferred Financial Services",
-        "Brownells, Inc."
+        "Principal Financial Group",
+        "Wellabe, Inc.",
+        "Far Reach Inc.",
+        "Hy-Vee, Inc.",
+        "Brownells, Inc.",
+        "Self-employed"
       ]
     },
     {
@@ -139,20 +213,25 @@
       "group": "Backend Frameworks",
       "proficient": false,
       "usedAt": [
-        "Source Allies"
+        "Source Allies",
+        "Patient Preferred Financial Services"
       ]
     },
     {
       "name": "Express",
       "group": "Backend Frameworks",
       "proficient": false,
-      "usedAt": []
+      "usedAt": [
+        "Hy-Vee, Inc."
+      ]
     },
     {
       "name": "Apollo GraphQL",
       "group": "Backend Frameworks",
       "proficient": false,
-      "usedAt": []
+      "usedAt": [
+        "Hy-Vee, Inc."
+      ]
     },
     {
       "name": "Blazor",
@@ -194,7 +273,12 @@
       "name": "Tailwind",
       "group": "Frontend Frameworks",
       "proficient": false,
-      "usedAt": []
+      "usedAt": [
+        "Source Allies",
+        "Patient Preferred Financial Services",
+        "Wellabe, Inc.",
+        "Hy-Vee, Inc."
+      ]
     },
     {
       "name": "WPF",
@@ -233,7 +317,8 @@
       "group": "Frontend Frameworks",
       "proficient": false,
       "usedAt": [
-        "Far Reach Inc."
+        "Far Reach Inc.",
+        "Hy-Vee, Inc."
       ]
     },
     {
@@ -246,13 +331,18 @@
       "name": "Material UI",
       "group": "Frontend Frameworks",
       "proficient": false,
-      "usedAt": []
+      "usedAt": [
+        "Source Allies",
+        "Wellabe, Inc."
+      ]
     },
     {
       "name": "DevExpress",
       "group": "Frontend Frameworks",
       "proficient": false,
-      "usedAt": []
+      "usedAt": [
+        "Hy-Vee, Inc."
+      ]
     },
     {
       "name": "Git",
@@ -266,8 +356,7 @@
         "Far Reach Inc.",
         "Hy-Vee, Inc.",
         "Stine Seed, Inc.",
-        "Brownells, Inc.",
-        "UPS"
+        "Brownells, Inc."
       ]
     },
     {
@@ -275,6 +364,8 @@
       "group": "DevOps / CI/CD",
       "proficient": true,
       "usedAt": [
+        "Source Allies",
+        "Patient Preferred Financial Services",
         "Principal Financial Group",
         "Hy-Vee, Inc."
       ]
@@ -284,6 +375,8 @@
       "group": "DevOps / CI/CD",
       "proficient": true,
       "usedAt": [
+        "Source Allies",
+        "Patient Preferred Financial Services",
         "Principal Financial Group"
       ]
     },
@@ -292,14 +385,29 @@
       "group": "DevOps / CI/CD",
       "proficient": true,
       "usedAt": [
-        "Stine Seed, Inc."
+        "Source Allies",
+        "Principal Financial Group",
+        "Wellabe, Inc.",
+        "Far Reach Inc.",
+        "Stine Seed, Inc.",
+        "Brownells, Inc."
       ]
     },
     {
       "name": "Concourse CI",
       "group": "DevOps / CI/CD",
       "proficient": true,
-      "usedAt": []
+      "usedAt": [
+        "Hy-Vee, Inc."
+      ]
+    },
+    {
+      "name": "Jenkins",
+      "group": "DevOps / CI/CD",
+      "proficient": false,
+      "usedAt": [
+        "Source Allies"
+      ]
     },
     {
       "name": "Terraform",
@@ -313,7 +421,9 @@
       "name": "Ansible",
       "group": "DevOps / CI/CD",
       "proficient": false,
-      "usedAt": []
+      "usedAt": [
+        "Source Allies"
+      ]
     },
     {
       "name": "Linux (cron)",
@@ -327,49 +437,81 @@
       "name": "Entity Framework Core",
       "group": "ORM",
       "proficient": true,
-      "usedAt": []
+      "usedAt": [
+        "Far Reach Inc."
+      ]
     },
     {
       "name": "Spring Data JPA",
       "group": "ORM",
       "proficient": false,
-      "usedAt": []
+      "usedAt": [
+        "Source Allies",
+        "Hy-Vee, Inc."
+      ]
     },
     {
       "name": "Dapper",
       "group": "ORM",
       "proficient": false,
-      "usedAt": []
+      "usedAt": [
+        "Patient Preferred Financial Services",
+        "Stine Seed, Inc.",
+        "Brownells, Inc."
+      ]
     },
     {
       "name": "Exposed",
       "group": "ORM",
       "proficient": false,
-      "usedAt": []
+      "usedAt": [
+        "Hy-Vee, Inc."
+      ]
     },
     {
       "name": "Docker",
       "group": "Containerization",
       "proficient": true,
-      "usedAt": []
+      "usedAt": [
+        "Source Allies",
+        "Patient Preferred Financial Services",
+        "Hy-Vee, Inc."
+      ]
     },
     {
       "name": "Kubernetes",
       "group": "Containerization",
       "proficient": false,
-      "usedAt": []
+      "usedAt": [
+        "Source Allies",
+        "Patient Preferred Financial Services",
+        "Hy-Vee, Inc."
+      ]
     },
     {
       "name": "NuGet",
       "group": "Containerization",
       "proficient": true,
-      "usedAt": []
+      "usedAt": [
+        "Patient Preferred Financial Services",
+        "Principal Financial Group",
+        "Wellabe, Inc.",
+        "Far Reach Inc.",
+        "Hy-Vee, Inc.",
+        "Stine Seed, Inc.",
+        "Brownells, Inc."
+      ]
     },
     {
       "name": "npm",
       "group": "Containerization",
       "proficient": false,
-      "usedAt": []
+      "usedAt": [
+        "Source Allies",
+        "Patient Preferred Financial Services",
+        "Far Reach Inc.",
+        "Stine Seed, Inc."
+      ]
     },
     {
       "name": "SQL Server",
@@ -378,7 +520,11 @@
       "usedAt": [
         "Source Allies",
         "Patient Preferred Financial Services",
-        "Far Reach Inc."
+        "Principal Financial Group",
+        "Wellabe, Inc.",
+        "Far Reach Inc.",
+        "Hy-Vee, Inc.",
+        "Brownells, Inc."
       ]
     },
     {
@@ -399,25 +545,38 @@
       "name": "SQLite",
       "group": "Data",
       "proficient": false,
-      "usedAt": []
+      "usedAt": [
+        "Source Allies",
+        "Hy-Vee, Inc."
+      ]
     },
     {
       "name": "MongoDB",
       "group": "Data",
       "proficient": false,
-      "usedAt": []
+      "usedAt": [
+        "Wellabe, Inc."
+      ]
     },
     {
       "name": "Redis",
       "group": "Data",
       "proficient": false,
-      "usedAt": []
+      "usedAt": [
+        "Patient Preferred Financial Services",
+        "Hy-Vee, Inc.",
+        "Brownells, Inc."
+      ]
     },
     {
       "name": "Elasticsearch",
       "group": "Data",
       "proficient": false,
-      "usedAt": []
+      "usedAt": [
+        "Wellabe, Inc.",
+        "Hy-Vee, Inc.",
+        "Brownells, Inc."
+      ]
     },
     {
       "name": "Manual data entry",
@@ -444,43 +603,54 @@
       "name": "Gradle",
       "group": "Build & Testing",
       "proficient": false,
-      "usedAt": []
+      "usedAt": [
+        "Source Allies",
+        "Hy-Vee, Inc."
+      ]
     },
     {
       "name": "Maven",
       "group": "Build & Testing",
       "proficient": false,
-      "usedAt": []
+      "usedAt": [
+        "Source Allies",
+        "Hy-Vee, Inc."
+      ]
     },
     {
       "name": "Yarn",
       "group": "Build & Testing",
       "proficient": false,
-      "usedAt": []
-    },
-    {
-      "name": "Webpack",
-      "group": "Build & Testing",
-      "proficient": false,
-      "usedAt": []
+      "usedAt": [
+        "Hy-Vee, Inc."
+      ]
     },
     {
       "name": "Cypress",
       "group": "Build & Testing",
       "proficient": false,
-      "usedAt": []
+      "usedAt": [
+        "Source Allies",
+        "Hy-Vee, Inc."
+      ]
     },
     {
       "name": "Selenium",
       "group": "Build & Testing",
       "proficient": false,
-      "usedAt": []
+      "usedAt": [
+        "Source Allies"
+      ]
     },
     {
       "name": "Gherkin",
       "group": "Build & Testing",
       "proficient": false,
-      "usedAt": []
+      "usedAt": [
+        "Source Allies",
+        "Patient Preferred Financial Services",
+        "Hy-Vee, Inc."
+      ]
     },
     {
       "name": "Production software engineering",
@@ -528,18 +698,38 @@
       ]
     },
     {
-      "name": "Secure programming",
-      "group": "Build & Testing",
-      "proficient": false,
-      "usedAt": []
-    },
-    {
-      "name": "Test automation (Playwright, Bruno)",
+      "name": "Test automation",
       "group": "Build & Testing",
       "proficient": false,
       "usedAt": [
         "Source Allies",
         "Patient Preferred Financial Services",
+        "Hy-Vee, Inc."
+      ]
+    },
+    {
+      "name": "Playwright",
+      "group": "Build & Testing",
+      "proficient": false,
+      "usedAt": [
+        "Source Allies",
+        "Patient Preferred Financial Services",
+        "Hy-Vee, Inc."
+      ]
+    },
+    {
+      "name": "Bruno",
+      "group": "Build & Testing",
+      "proficient": false,
+      "usedAt": [
+        "Source Allies"
+      ]
+    },
+    {
+      "name": "Kotest",
+      "group": "Build & Testing",
+      "proficient": false,
+      "usedAt": [
         "Hy-Vee, Inc."
       ]
     },
@@ -561,7 +751,9 @@
       "name": "JetBrains IDEs",
       "group": "Tooling",
       "proficient": false,
-      "usedAt": []
+      "usedAt": [
+        "Hy-Vee, Inc."
+      ]
     },
     {
       "name": "Visual Studio / VS Code",
@@ -576,14 +768,18 @@
         "Hy-Vee, Inc.",
         "Stine Seed, Inc.",
         "Brownells, Inc.",
-        "UPS"
+        "Self-employed"
       ]
     },
     {
       "name": "SSMS / SSIS",
       "group": "Tooling",
       "proficient": false,
-      "usedAt": []
+      "usedAt": [
+        "Patient Preferred Financial Services",
+        "Hy-Vee, Inc.",
+        "Brownells, Inc."
+      ]
     },
     {
       "name": "dbt",
@@ -603,7 +799,16 @@
       "name": "Postman",
       "group": "Tooling",
       "proficient": false,
-      "usedAt": []
+      "usedAt": [
+        "Source Allies",
+        "Patient Preferred Financial Services",
+        "Principal Financial Group",
+        "Wellabe, Inc.",
+        "Far Reach Inc.",
+        "Hy-Vee, Inc.",
+        "Stine Seed, Inc.",
+        "Brownells, Inc."
+      ]
     },
     {
       "name": "Figma",
@@ -617,18 +822,20 @@
       "name": "Payment scheduling and processing",
       "group": "Tooling",
       "proficient": false,
-      "usedAt": []
+      "usedAt": [
+        "Patient Preferred Financial Services"
+      ]
     },
     {
       "name": "BizTalk migration",
       "group": "Tooling",
       "proficient": false,
       "usedAt": [
-        "Brownells, Inc."
+        "Wellabe, Inc."
       ]
     },
     {
-      "name": "MS Office / VS Code",
+      "name": "MS Office",
       "group": "Tooling",
       "proficient": false,
       "usedAt": [
@@ -647,7 +854,11 @@
       "name": "SQL Server Data Tools",
       "group": "Tooling",
       "proficient": false,
-      "usedAt": []
+      "usedAt": [
+        "Patient Preferred Financial Services",
+        "Hy-Vee, Inc.",
+        "Brownells, Inc."
+      ]
     },
     {
       "name": "AWS",
@@ -665,8 +876,11 @@
       "proficient": true,
       "usedAt": [
         "Source Allies",
+        "Principal Financial Group",
+        "Wellabe, Inc.",
         "Far Reach Inc.",
-        "Stine Seed, Inc."
+        "Stine Seed, Inc.",
+        "Brownells, Inc."
       ]
     },
     {
@@ -689,7 +903,9 @@
       "name": "S3",
       "group": "Cloud",
       "proficient": false,
-      "usedAt": []
+      "usedAt": [
+        "Patient Preferred Financial Services"
+      ]
     },
     {
       "name": "RDS",
@@ -744,13 +960,24 @@
       "name": "Scrum",
       "group": "Project Management",
       "proficient": true,
-      "usedAt": []
+      "usedAt": [
+        "Source Allies",
+        "Patient Preferred Financial Services",
+        "Principal Financial Group",
+        "Wellabe, Inc.",
+        "Far Reach Inc.",
+        "Hy-Vee, Inc.",
+        "Stine Seed, Inc.",
+        "Brownells, Inc."
+      ]
     },
     {
       "name": "Kanban",
       "group": "Project Management",
       "proficient": false,
-      "usedAt": []
+      "usedAt": [
+        "Hy-Vee, Inc."
+      ]
     },
     {
       "name": "Agile",
@@ -764,16 +991,22 @@
       "name": "Jira",
       "group": "Project Management",
       "proficient": true,
-      "usedAt": []
+      "usedAt": [
+        "Patient Preferred Financial Services",
+        "Hy-Vee, Inc."
+      ]
     },
     {
       "name": "GitHub Projects",
       "group": "Project Management",
       "proficient": false,
-      "usedAt": []
+      "usedAt": [
+        "Source Allies",
+        "Patient Preferred Financial Services"
+      ]
     },
     {
-      "name": "Estimation and proofs of concept",
+      "name": "ServiceNow",
       "group": "Project Management",
       "proficient": false,
       "usedAt": [
@@ -781,11 +1014,11 @@
       ]
     },
     {
-      "name": "Vendor partnership",
+      "name": "Estimation and proofs of concept",
       "group": "Project Management",
       "proficient": false,
       "usedAt": [
-        "Patient Preferred Financial Services"
+        "Source Allies"
       ]
     },
     {
@@ -818,46 +1051,53 @@
       "name": "Hiring & interviewing",
       "group": "Leadership",
       "proficient": false,
-      "usedAt": []
+      "usedAt": [
+        "Source Allies"
+      ]
     },
     {
       "name": "Mentoring & coaching",
       "group": "Leadership",
       "proficient": false,
-      "usedAt": []
+      "usedAt": [
+        "Source Allies",
+        "Wellabe, Inc.",
+        "UPS"
+      ]
     },
     {
       "name": "Technical delivery leadership",
       "group": "Leadership",
       "proficient": false,
-      "usedAt": []
+      "usedAt": [
+        "Source Allies",
+        "Wellabe, Inc.",
+        "Hy-Vee, Inc."
+      ]
     },
     {
       "name": "Vendor management",
       "group": "Leadership",
       "proficient": false,
-      "usedAt": []
+      "usedAt": [
+        "Patient Preferred Financial Services"
+      ]
     },
     {
       "name": "Technology strategy & budgeting",
       "group": "Leadership",
       "proficient": false,
-      "usedAt": []
+      "usedAt": [
+        "Patient Preferred Financial Services"
+      ]
     },
     {
       "name": "Written communication",
       "group": "Leadership",
       "proficient": false,
       "usedAt": [
-        "Source Allies"
-      ]
-    },
-    {
-      "name": "Time management in changing priorities",
-      "group": "Leadership",
-      "proficient": false,
-      "usedAt": [
-        "Source Allies"
+        "Source Allies",
+        "Wellabe, Inc."
       ]
     },
     {
@@ -898,7 +1138,7 @@
       ]
     },
     {
-      "name": "12+ years software engineering",
+      "name": "11+ years software engineering",
       "group": "Leadership",
       "proficient": false,
       "usedAt": []
@@ -911,7 +1151,8 @@
         "Source Allies",
         "Patient Preferred Financial Services",
         "Hy-Vee, Inc.",
-        "Stine Seed, Inc."
+        "Stine Seed, Inc.",
+        "UPS"
       ]
     },
     {
@@ -922,7 +1163,8 @@
         "Source Allies",
         "Patient Preferred Financial Services",
         "Wellabe, Inc.",
-        "Hy-Vee, Inc."
+        "Hy-Vee, Inc.",
+        "Stine Seed, Inc."
       ]
     }
   ],
@@ -941,41 +1183,73 @@
       "dates": "December 2024 – Present",
       "detail": "Consultant across 4+ client engagements in financial services, insurance, identity management, and enterprise web, spanning full-stack development, delivery leadership, coaching, and generative AI. Ranked #1 interviewer for 2025 and the first half of 2026, with 30+ interviews and ~10 hires still with the company. Technical delivery lead for a regional mutual insurer's data engineering engagement (SQL Server, T-SQL, Databricks, dbt), including project management and coaching. Led English/French internationalization of a roofing-materials manufacturer's customer portal and outgoing email for the US and Canada (Vue I18n, Thymeleaf, Spring Boot). Bootstrapped a generative AI initiative on AWS Bedrock. Redesigning a federally backed bank's high-traffic web application, which handles all of its money intake: reworked the frontend, built its first public API and secured it, and moved identity to PingOne, migrating Active Directory and LDAP users. Helped design a digital-identity company's webinar platform in Figma. Mentor and teach the company's apprentices.",
       "technologies": [
+        "C#",
+        "Java",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "SQL",
+        "HTML",
+        "CSS / Sass / Less",
+        ".NET Framework",
+        "Spring Boot",
+        "Spring Data JPA",
+        "GraphQL",
+        "Node.js",
         "Vue.js",
         "React",
-        "Java",
-        "Spring Boot",
-        "GraphQL",
-        "C#",
-        "TypeScript",
-        "Python",
-        "Node.js",
-        "AWS Bedrock",
-        "Azure",
+        "Tailwind",
+        "Material UI",
+        "npm",
+        "Gradle",
+        "Maven",
         "SQL Server",
+        "SQLite",
         "Databricks",
         "dbt",
+        "AWS Bedrock",
+        "Azure",
+        "Docker",
+        "Kubernetes",
+        "Ansible",
         "PingOne",
         "Active Directory / LDAP",
+        "Git",
+        "GitHub Actions",
+        "Jenkins",
+        "Azure DevOps",
+        "Visual Studio / VS Code",
+        "Postman",
+        "Bash",
+        "PowerShell",
         "Figma",
+        "Test automation",
+        "Playwright",
+        "Bruno",
+        "Cypress",
+        "Selenium",
+        "Gherkin",
         "LLM evaluation",
-        "Written communication",
-        "Time management in changing priorities",
-        "Estimation and proofs of concept",
-        "Agile",
+        "Data modeling",
         "Enterprise architecture",
-        "Manual process documentation",
+        "Integration patterns",
+        "Secure coding",
+        "Scrum",
+        "Agile",
+        "GitHub Projects",
+        "ServiceNow",
+        "Technical delivery leadership",
         "Technical delivery",
         "Platform strategy",
-        "Git",
-        "Integration patterns",
-        "Communication",
-        "Data modeling",
-        "MS Office / VS Code",
-        "Prioritization under change",
+        "Estimation and proofs of concept",
+        "Hiring & interviewing",
+        "Mentoring & coaching",
         "Stakeholder management",
-        "Test automation (Playwright, Bruno)",
-        "Secure coding"
+        "Written communication",
+        "Communication",
+        "Manual process documentation",
+        "Prioritization under change",
+        "MS Office"
       ]
     },
     {
@@ -985,28 +1259,65 @@
       "dates": "November 2021 – Present",
       "detail": "Took over a clinic payment and patient-management platform from a larger development team and run it solo, reporting to leadership. Own technology strategy, budget, vendor relationships (DataX, ACHeck, Web.com), and security and compliance. Cut monthly AWS costs ~91% (~$1,400 → ~$120) over three years while improving availability, stability, and speed. Modernized the platform from an AngularJS frontend, .NET Framework API, and SQL Server with SQL Jobs on Windows Server 2012 EC2 instances to SSR Next.js on AWS via OpenNext, modern .NET Minimal APIs on AWS Lambda, PostgreSQL on AWS RDS, and crontab on a nano Linux instance. Built resiliency and fallback plans into critical third-party integrations, including ACH payments.",
       "technologies": [
-        ".NET Framework 4.5 → .NET 10",
-        "AngularJS → Next.js",
-        "SQL Server → PostgreSQL",
-        "EC2 → CloudFront + Lambda + OpenNext",
-        "SQL Jobs → Linux (crontab)",
+        "C#",
+        "TypeScript",
+        "JavaScript",
+        "SQL",
+        "HTML",
+        "CSS / Sass / Less",
+        ".NET Framework",
+        ".NET (Core)",
+        "React / Next.js",
+        "AngularJS",
+        "Node.js",
+        "Tailwind",
+        "npm",
+        "NuGet",
+        "Dapper",
+        "SQL Server",
+        "PostgreSQL",
+        "Redis",
+        "SSMS / SSIS",
+        "SQL Server Data Tools",
+        "AWS",
+        "EC2",
+        "S3",
+        "RDS",
+        "CloudFront",
+        "Lambda",
+        "OpenNext",
+        "Docker",
+        "Kubernetes",
+        "Linux (cron)",
         "Terraform",
-        "Production software engineering",
-        "Vendor partnership",
-        "Enterprise architecture",
-        "Working without source control",
-        "Manual process documentation",
-        "Technical delivery",
-        "Platform strategy",
         "Git",
-        "Integration patterns",
-        "Communication",
+        "GitHub Actions",
+        "Visual Studio / VS Code",
+        "Postman",
+        "Bash",
+        "PowerShell",
+        "Test automation",
+        "Playwright",
+        "Gherkin",
+        "Production software engineering",
+        "Payment scheduling and processing",
         "Data modeling",
-        "MS Office / VS Code",
-        "Prioritization under change",
+        "Enterprise architecture",
+        "Integration patterns",
+        "Secure coding",
+        "Scrum",
+        "GitHub Projects",
+        "Jira",
+        "Technology strategy & budgeting",
+        "Platform strategy",
+        "Technical delivery",
+        "Vendor management",
         "Stakeholder management",
-        "Test automation (Playwright, Bruno)",
-        "Secure coding"
+        "Communication",
+        "Manual process documentation",
+        "Working without source control",
+        "Prioritization under change",
+        "MS Office"
       ]
     },
     {
@@ -1016,15 +1327,30 @@
       "dates": "June 2024 – December 2024",
       "detail": "Modernized legacy .NET applications and the pipelines that ship them. Cut build times in existing pipelines by 80%+, tightening developer feedback loops. Set up CI/CD in GitHub Actions and supported on-prem-to-AWS migrations using Lambda and SNS.",
       "technologies": [
+        "C#",
+        ".NET Framework",
+        ".NET (Core)",
+        "NuGet",
+        "AWS",
+        "Lambda",
+        "SQL Server",
+        "Git",
+        "GitHub",
+        "GitHub Actions",
+        "Azure DevOps",
+        "Visual Studio / VS Code",
+        "Postman",
+        "Bash",
+        "PowerShell",
         "Enterprise architecture",
-        "Manual process documentation",
+        "Integration patterns",
+        "Secure coding",
+        "Scrum",
         "Technical delivery",
         "Platform strategy",
-        "Git",
-        "Integration patterns",
+        "Manual process documentation",
         "Communication",
-        "MS Office / VS Code",
-        "Secure coding"
+        "MS Office"
       ]
     },
     {
@@ -1034,17 +1360,40 @@
       "dates": "July 2022 – June 2024",
       "detail": "Led small teams modernizing the company's software and unifying its tech stack. Led the team that owned the company's main revenue-generating product, training and supporting every engineer on it. Mentored 7 junior and mid-level engineers and paired with each intern for their entire internship. Migrated WPF desktop apps to Blazor web apps and improved the performance of legacy software. Reengineered CI/CD to increase developer throughput and added test-coverage requirements. Improved business-critical daily batch programs and built a department wiki to centralize documentation.",
       "technologies": [
+        "C#",
+        "HTML",
+        "CSS / Sass / Less",
+        ".NET (Core)",
+        ".NET Framework",
+        "Blazor",
+        "WPF",
+        "Tailwind",
+        "Material UI",
+        "NuGet",
+        "MongoDB",
+        "Elasticsearch",
+        "SQL Server",
+        "Git",
+        "Azure DevOps",
+        "Visual Studio / VS Code",
+        "Postman",
+        "Bash",
+        "PowerShell",
+        "BizTalk migration",
+        "Data modeling",
         "Enterprise architecture",
-        "Manual process documentation",
+        "Integration patterns",
+        "Secure coding",
+        "Scrum",
+        "Technical delivery leadership",
         "Technical delivery",
         "Platform strategy",
-        "Git",
-        "Integration patterns",
-        "Communication",
-        "Data modeling",
-        "MS Office / VS Code",
+        "Mentoring & coaching",
         "Stakeholder management",
-        "Secure coding"
+        "Written communication",
+        "Communication",
+        "Manual process documentation",
+        "MS Office"
       ]
     },
     {
@@ -1054,15 +1403,37 @@
       "dates": "March 2022 – June 2022",
       "detail": "Built full-stack features for a homegrown ERP system with Angular, RxJS, .NET, and SQL Server on Azure, using ASP.NET Boilerplate, PrimeNG, and Bootstrap, and upgraded the company's internal .NET applications.",
       "technologies": [
+        "C#",
+        "TypeScript",
+        "JavaScript",
+        "SQL",
+        "HTML",
+        "CSS / Sass / Less",
+        ".NET Framework",
+        ".NET (Core)",
+        "Angular",
+        "RxJS",
+        "Bootstrap",
+        "Entity Framework Core",
+        "NuGet",
+        "npm",
+        "SQL Server",
+        "Azure",
+        "Git",
+        "Azure DevOps",
+        "Visual Studio / VS Code",
+        "Postman",
+        "Bash",
+        "PowerShell",
+        "Data modeling",
         "Enterprise architecture",
+        "Integration patterns",
+        "Secure coding",
+        "Scrum",
         "Technical delivery",
         "Platform strategy",
-        "Git",
-        "Integration patterns",
         "Communication",
-        "Data modeling",
-        "MS Office / VS Code",
-        "Secure coding"
+        "MS Office"
       ]
     },
     {
@@ -1072,18 +1443,65 @@
       "dates": "October 2019 – March 2022",
       "detail": "Worked across legacy .NET and WinForms applications and greenfield React, Kotlin, Spring Boot, Ktor, and GraphQL services, federated with Apollo on Google Cloud. Helped build a Tax API on a task force, managing product tax values for 450+ grocery and convenience stores and publishing updates to every store over pub/sub. Seeded new stores with millions of tax records in batches, with a check after each batch that every item was accounted for. Led the move of widely used shared libraries from a file share to GitHub, with CI/CD, artifact storage, and automated tests. Cut CI/CD build times by 50%+.",
       "technologies": [
-        "Enterprise architecture",
-        "Manual process documentation",
-        "Technical delivery",
+        "C#",
+        "Visual Basic (VB.NET)",
+        "Kotlin",
+        "Java",
+        "JavaScript",
+        "HTML",
+        "CSS / Sass / Less",
+        ".NET Framework",
+        "Spring Boot",
+        "Spring Data JPA",
+        "Ktor",
+        "Exposed",
+        "GraphQL",
+        "Apollo GraphQL",
+        "Express",
+        "React",
+        "RxJS",
+        "Tailwind",
+        "DevExpress",
+        "NuGet",
+        "Yarn",
+        "Gradle",
+        "Maven",
+        "Redis",
+        "Elasticsearch",
+        "SQL Server",
+        "SQLite",
+        "SSMS / SSIS",
+        "SQL Server Data Tools",
+        "Google Cloud",
+        "Docker",
+        "Kubernetes",
+        "GitHub",
         "Git",
-        "Integration patterns",
-        "Communication",
+        "Concourse CI",
+        "JetBrains IDEs",
+        "Visual Studio / VS Code",
+        "Postman",
+        "Bash",
+        "PowerShell",
+        "Test automation",
+        "Playwright",
+        "Kotest",
+        "Cypress",
+        "Gherkin",
         "Data modeling",
-        "MS Office / VS Code",
-        "Prioritization under change",
+        "Enterprise architecture",
+        "Integration patterns",
+        "Secure coding",
+        "Scrum",
+        "Kanban",
+        "Jira",
+        "Technical delivery leadership",
+        "Technical delivery",
         "Stakeholder management",
-        "Test automation (Playwright, Bruno)",
-        "Secure coding"
+        "Communication",
+        "Manual process documentation",
+        "Prioritization under change",
+        "MS Office"
       ]
     },
     {
@@ -1093,15 +1511,33 @@
       "dates": "April 2019 – October 2019",
       "detail": "Built features for employee portals that manage seed production, packaging, and sales (Angular, .NET Core), set up CI/CD in Azure DevOps, and kept a tight feedback loop with users.",
       "technologies": [
-        "Enterprise architecture",
-        "Technical delivery",
+        "C#",
+        "TypeScript",
+        "JavaScript",
+        "HTML",
+        "CSS / Sass / Less",
+        ".NET (Core)",
+        "Angular",
+        "Dapper",
+        "npm",
+        "NuGet",
+        "Azure",
         "Git",
-        "Integration patterns",
-        "Communication",
+        "Azure DevOps",
+        "Visual Studio / VS Code",
+        "Postman",
+        "Bash",
+        "PowerShell",
         "Data modeling",
-        "MS Office / VS Code",
+        "Enterprise architecture",
+        "Integration patterns",
+        "Secure coding",
+        "Scrum",
+        "Technical delivery",
+        "Stakeholder management",
+        "Communication",
         "Prioritization under change",
-        "Secure coding"
+        "MS Office"
       ]
     },
     {
@@ -1111,12 +1547,32 @@
       "dates": "December 2017 – April 2019",
       "detail": "Integrated a new third-party ERP with existing WMS and POS systems, building pub/sub message pathways and failover on IBM MQ, with a Razor Pages, jQuery, and Bootstrap frontend on .NET Framework APIs.",
       "technologies": [
-        "BizTalk migration",
-        "Manual process documentation",
+        "C#",
+        "JavaScript",
+        "HTML",
+        "CSS / Sass / Less",
+        ".NET Framework",
+        ".NET (Core)",
+        "jQuery",
+        "Bootstrap",
+        "NuGet",
+        "Dapper",
+        "Redis",
+        "Elasticsearch",
+        "SQL Server",
+        "SSMS / SSIS",
+        "SQL Server Data Tools",
         "Git",
+        "Azure DevOps",
+        "Visual Studio / VS Code",
+        "Postman",
+        "Bash",
+        "PowerShell",
         "Integration patterns",
+        "Scrum",
+        "Manual process documentation",
         "Communication",
-        "MS Office / VS Code"
+        "MS Office"
       ]
     },
     {
@@ -1127,9 +1583,25 @@
       "detail": "Promoted twice in two years. Supervised 30+ drivers and 40+ inside employees on safety, production, and attendance, and personally trained more than half of them. Package Center Supervisor (March 2015 – December 2017): Ran daytime delivery operations for every driver: kept routes on track, handled emergencies, and tracked fuel use, time-card accuracy, and the delivery-area map. Local Sort Supervisor (March 2014 – March 2015): Ran the evening sort of 30+ package cars into five outbound trailers, and handled training, certifications, terminations, and personnel management. Package Handler (March 2013 – March 2014): Loaded and unloaded trucks, then processed international shipments for air and freight; trained in hazardous-materials handling and classification.",
       "technologies": [
         "Manual data entry",
-        "Git",
+        "Mentoring & coaching",
+        "Prioritization under change",
         "Communication",
-        "MS Office / VS Code"
+        "MS Office"
+      ]
+    },
+    {
+      "id": "job-self-employed",
+      "kind": "job",
+      "title": "Freelance Web Developer, Self-employed",
+      "dates": "2010 – 2013",
+      "detail": "Built small websites and web apps for family members, plus practice projects, in ASP.NET with C#, HTML, CSS, and JavaScript, hosted on Windows Server.",
+      "technologies": [
+        "C#",
+        ".NET Framework",
+        "HTML",
+        "CSS / Sass / Less",
+        "JavaScript",
+        "Visual Studio / VS Code"
       ]
     },
     {
