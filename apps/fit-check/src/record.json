@@ -669,35 +669,6 @@
       ]
     },
     {
-      "name": "Enterprise architecture",
-      "group": "Build & Testing",
-      "proficient": false,
-      "usedAt": [
-        "Source Allies",
-        "Patient Preferred Financial Services",
-        "Principal Financial Group",
-        "Wellabe, Inc.",
-        "Far Reach Inc.",
-        "Hy-Vee, Inc.",
-        "Stine Seed, Inc."
-      ]
-    },
-    {
-      "name": "Integration patterns",
-      "group": "Build & Testing",
-      "proficient": false,
-      "usedAt": [
-        "Source Allies",
-        "Patient Preferred Financial Services",
-        "Principal Financial Group",
-        "Wellabe, Inc.",
-        "Far Reach Inc.",
-        "Hy-Vee, Inc.",
-        "Stine Seed, Inc.",
-        "Brownells, Inc."
-      ]
-    },
-    {
       "name": "Test automation",
       "group": "Build & Testing",
       "proficient": false,
@@ -745,6 +716,59 @@
         "Far Reach Inc.",
         "Hy-Vee, Inc.",
         "Stine Seed, Inc."
+      ]
+    },
+    {
+      "name": "Solution architecture",
+      "group": "Architecture",
+      "proficient": false,
+      "usedAt": [
+        "Source Allies",
+        "Patient Preferred Financial Services",
+        "Wellabe, Inc.",
+        "Hy-Vee, Inc."
+      ]
+    },
+    {
+      "name": "Enterprise architecture",
+      "group": "Architecture",
+      "proficient": false,
+      "usedAt": [
+        "Source Allies",
+        "Patient Preferred Financial Services",
+        "Principal Financial Group",
+        "Wellabe, Inc.",
+        "Far Reach Inc.",
+        "Hy-Vee, Inc.",
+        "Stine Seed, Inc."
+      ]
+    },
+    {
+      "name": "Integration patterns",
+      "group": "Architecture",
+      "proficient": false,
+      "usedAt": [
+        "Source Allies",
+        "Patient Preferred Financial Services",
+        "Principal Financial Group",
+        "Wellabe, Inc.",
+        "Far Reach Inc.",
+        "Hy-Vee, Inc.",
+        "Stine Seed, Inc.",
+        "Brownells, Inc."
+      ]
+    },
+    {
+      "name": "Modernization",
+      "group": "Architecture",
+      "proficient": false,
+      "usedAt": [
+        "Source Allies",
+        "Patient Preferred Financial Services",
+        "Principal Financial Group",
+        "Wellabe, Inc.",
+        "Far Reach Inc.",
+        "Hy-Vee, Inc."
       ]
     },
     {
@@ -1048,6 +1072,17 @@
       ]
     },
     {
+      "name": "Team leadership",
+      "group": "Leadership",
+      "proficient": false,
+      "usedAt": [
+        "Source Allies",
+        "Patient Preferred Financial Services",
+        "Wellabe, Inc.",
+        "Hy-Vee, Inc."
+      ]
+    },
+    {
       "name": "Hiring & interviewing",
       "group": "Leadership",
       "proficient": false,
@@ -1181,7 +1216,7 @@
       "kind": "job",
       "title": "Software Consultant, Source Allies",
       "dates": "December 2024 – Present",
-      "detail": "Consultant across 4+ client engagements in financial services, insurance, identity management, and enterprise web, spanning full-stack development, delivery leadership, coaching, and generative AI. Ranked #1 interviewer for 2025 and the first half of 2026, with 30+ interviews and ~10 hires still with the company. Technical delivery lead for a regional mutual insurer's data engineering engagement (SQL Server, T-SQL, Databricks, dbt), including project management and coaching. Led English/French internationalization of a roofing-materials manufacturer's customer portal and outgoing email for the US and Canada (Vue I18n, Thymeleaf, Spring Boot). Bootstrapped a generative AI initiative on AWS Bedrock. Redesigning a federally backed bank's high-traffic web application, which handles all of its money intake: reworked the frontend, built its first public API and secured it, and moved identity to PingOne, migrating Active Directory and LDAP users. Helped design a digital-identity company's webinar platform in Figma. Mentor and teach the company's apprentices.",
+      "detail": "Consultant across 4+ client engagements in financial services, insurance, identity management, and enterprise web, spanning solution architecture, modernization, full-stack development, delivery leadership, coaching, and generative AI. Ranked #1 interviewer for 2025 and the first half of 2026, with 30+ interviews and ~10 hires still with the company. Technical delivery lead for a regional mutual insurer's data engineering engagement (SQL Server, T-SQL, Databricks, dbt), including project management and coaching. Led English/French internationalization of a roofing-materials manufacturer's customer portal and outgoing email for the US and Canada (Vue I18n, Thymeleaf, Spring Boot). Bootstrapped a generative AI initiative on AWS Bedrock. Redesigning a federally backed bank's high-traffic web application, which handles all of its money intake: reworked the frontend, built its first public API and secured it, and moved identity to PingOne, migrating Active Directory and LDAP users. Designed that public API's solution architecture with the client's architecture team, taking the design document and diagram through 13+ iterations: full isolation in a DMZ, reading from a replica of the production database. Led team efforts such as monitoring and alerting and the UI implementation decisions, and was one of the leads who delivered a federally backed bank's first public API by its deadline. Led the company's C# group, walking engineers through new language and .NET features as they shipped. Helped design a digital-identity company's webinar platform in Figma. Mentor and teach the company's apprentices.",
       "technologies": [
         "C#",
         "Java",
@@ -1231,6 +1266,8 @@
         "Gherkin",
         "LLM evaluation",
         "Data modeling",
+        "Solution architecture",
+        "Modernization",
         "Enterprise architecture",
         "Integration patterns",
         "Secure coding",
@@ -1238,6 +1275,7 @@
         "Agile",
         "GitHub Projects",
         "ServiceNow",
+        "Team leadership",
         "Technical delivery leadership",
         "Technical delivery",
         "Platform strategy",
@@ -1257,7 +1295,7 @@
       "kind": "job",
       "title": "Fractional CTO, Patient Preferred Financial Services",
       "dates": "November 2021 – Present",
-      "detail": "Took over a clinic payment and patient-management platform from a larger development team and run it solo, reporting to leadership. Own technology strategy, budget, vendor relationships (DataX, ACHeck, Web.com), and security and compliance. Cut monthly AWS costs ~91% (~$1,400 → ~$120) over three years while improving availability, stability, and speed. Modernized the platform from an AngularJS frontend, .NET Framework API, and SQL Server with SQL Jobs on Windows Server 2012 EC2 instances to SSR Next.js on AWS via OpenNext, modern .NET Minimal APIs on AWS Lambda, PostgreSQL on AWS RDS, and crontab on a nano Linux instance. Built resiliency and fallback plans into critical third-party integrations, including ACH payments.",
+      "detail": "Took over a clinic payment and patient-management platform from a larger development team and run it solo, reporting to leadership. Own technology strategy, budget, vendor relationships (DataX, ACHeck, Web.com), and security and compliance. Cut monthly AWS costs ~91% (~$1,400 → ~$120) over three years while improving availability, stability, and speed. Led the platform's modernization end to end, from an AngularJS frontend, .NET Framework API, and SQL Server with SQL Jobs on Windows Server 2012 EC2 instances to SSR Next.js on AWS via OpenNext, modern .NET Minimal APIs on AWS Lambda, PostgreSQL on AWS RDS, and crontab on a nano Linux instance. Built resiliency and fallback plans into critical third-party integrations, including ACH payments. Lead the company's technology direction, and directed contractors and vendor developers through the platform handoff and modernization.",
       "technologies": [
         "C#",
         "TypeScript",
@@ -1302,6 +1340,8 @@
         "Production software engineering",
         "Payment scheduling and processing",
         "Data modeling",
+        "Solution architecture",
+        "Modernization",
         "Enterprise architecture",
         "Integration patterns",
         "Secure coding",
@@ -1310,6 +1350,7 @@
         "Jira",
         "Technology strategy & budgeting",
         "Platform strategy",
+        "Team leadership",
         "Technical delivery",
         "Vendor management",
         "Stakeholder management",
@@ -1342,6 +1383,7 @@
         "Postman",
         "Bash",
         "PowerShell",
+        "Modernization",
         "Enterprise architecture",
         "Integration patterns",
         "Secure coding",
@@ -1358,7 +1400,7 @@
       "kind": "job",
       "title": "Software Engineer 3, Wellabe, Inc.",
       "dates": "July 2022 – June 2024",
-      "detail": "Led small teams modernizing the company's software and unifying its tech stack. Led the team that owned the company's main revenue-generating product, training and supporting every engineer on it. Mentored 7 junior and mid-level engineers and paired with each intern for their entire internship. Migrated WPF desktop apps to Blazor web apps and improved the performance of legacy software. Reengineered CI/CD to increase developer throughput and added test-coverage requirements. Improved business-critical daily batch programs and built a department wiki to centralize documentation.",
+      "detail": "Led small teams modernizing the company's software and unifying its tech stack. Technical lead for a team of five engineers that owned the company's main revenue-generating product, training and supporting every engineer on it. Mentored 7 junior and mid-level engineers and paired with each intern for their entire internship. Migrated WPF desktop apps to Blazor web apps and improved the performance of legacy software. Reengineered CI/CD to increase developer throughput and added test-coverage requirements. Improved business-critical daily batch programs and built a department wiki to centralize documentation.",
       "technologies": [
         "C#",
         "HTML",
@@ -1381,10 +1423,13 @@
         "PowerShell",
         "BizTalk migration",
         "Data modeling",
+        "Solution architecture",
+        "Modernization",
         "Enterprise architecture",
         "Integration patterns",
         "Secure coding",
         "Scrum",
+        "Team leadership",
         "Technical delivery leadership",
         "Technical delivery",
         "Platform strategy",
@@ -1426,6 +1471,7 @@
         "Bash",
         "PowerShell",
         "Data modeling",
+        "Modernization",
         "Enterprise architecture",
         "Integration patterns",
         "Secure coding",
@@ -1441,7 +1487,7 @@
       "kind": "job",
       "title": "Software Engineer, Hy-Vee, Inc.",
       "dates": "October 2019 – March 2022",
-      "detail": "Worked across legacy .NET and WinForms applications and greenfield React, Kotlin, Spring Boot, Ktor, and GraphQL services, federated with Apollo on Google Cloud. Helped build a Tax API on a task force, managing product tax values for 450+ grocery and convenience stores and publishing updates to every store over pub/sub. Seeded new stores with millions of tax records in batches, with a check after each batch that every item was accounted for. Led the move of widely used shared libraries from a file share to GitHub, with CI/CD, artifact storage, and automated tests. Cut CI/CD build times by 50%+.",
+      "detail": "Worked across legacy .NET and WinForms applications and greenfield React, Kotlin, Spring Boot, Ktor, and GraphQL services, federated with Apollo on Google Cloud. Helped build a Tax API on a task force, managing product tax values for 450+ grocery and convenience stores and publishing updates to every store over pub/sub. Seeded new stores with millions of tax records in batches, with a check after each batch that every item was accounted for. Led the move of widely used shared libraries from a file share to GitHub, with CI/CD, artifact storage, and automated tests. Cut CI/CD build times by 50%+. Led interns and guided junior (level 1) engineers on the team.",
       "technologies": [
         "C#",
         "Visual Basic (VB.NET)",
@@ -1489,12 +1535,15 @@
         "Cypress",
         "Gherkin",
         "Data modeling",
+        "Solution architecture",
+        "Modernization",
         "Enterprise architecture",
         "Integration patterns",
         "Secure coding",
         "Scrum",
         "Kanban",
         "Jira",
+        "Team leadership",
         "Technical delivery leadership",
         "Technical delivery",
         "Stakeholder management",

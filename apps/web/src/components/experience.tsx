@@ -1,8 +1,9 @@
 import { fmtMonth, slug, type Variant } from "@/lib/resume";
 
 // Skills in these groups are how Ryan works, not what he built with. They stay on the Skills page (and still link
-// skills to jobs), but a job card shows only its technical tags, so the stack stands out.
-const SOFT_GROUPS = new Set(["Project Management", "Leadership"]);
+// skills to jobs), but a job card shows only its tools, so the stack stands out. Same list as the printed resumes
+// (NOT_TOOLS in packages/resume/resume-data.mjs).
+const SOFT_GROUPS = new Set(["Project Management", "Leadership", "Architecture"]);
 const TAGS_SHOWN = 10;
 
 function technicalTags(variant: Variant, technologies: string[]) {

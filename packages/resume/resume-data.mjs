@@ -58,11 +58,12 @@ export function mentions(name, text) {
 // The job's own words, without its technologies list.
 export const jobProse = (w) => [w.position, w.summary, ...(w.highlights ?? []), ...(w.roles ?? []).flatMap((r) => r.highlights)].join(" ");
 
-// The "Technologies:" line on the printed resumes leaves out what the job's text already says, and ways of working
-// (the Project Management and Leadership groups), matching the job cards on the site. The site keeps the full list,
-// since that's what links skills to jobs.
-const WAYS_OF_WORKING = new Set(resume.skills.filter((g) => ["Project Management", "Leadership"].includes(g.name)).flatMap((g) => g.keywords.map((k) => k.name)));
-export const printedTechnologies = (w) => (w.technologies ?? []).filter((t) => !WAYS_OF_WORKING.has(t) && !mentions(t, jobProse(w)));
+// The "Technologies:" line on the printed resumes lists tools only: it leaves out what the job's text already says,
+// and the groups that aren't tools (ways of working and architecture practice), matching the job cards on the site
+// (apps/web/src/components/experience.tsx). The site keeps the full list, since that's what links skills to jobs.
+export const NOT_TOOLS = ["Project Management", "Leadership", "Architecture"];
+const notTools = new Set(resume.skills.filter((g) => NOT_TOOLS.includes(g.name)).flatMap((g) => g.keywords.map((k) => k.name)));
+export const printedTechnologies = (w) => (w.technologies ?? []).filter((t) => !notTools.has(t) && !mentions(t, jobProse(w)));
 
 export const educationLine = (e) => ({
   degree: e.studyType === "Coursework" ? `${e.area} coursework` : `${e.studyType} ${e.area}`,

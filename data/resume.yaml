@@ -126,13 +126,17 @@ skills:
       - { name: Gherkin }
       - { name: Production software engineering }
       - { name: LLM evaluation }
-      - { name: Enterprise architecture }
-      - { name: Integration patterns }
       - { name: Test automation }
       - { name: Playwright }
       - { name: Bruno }
       - { name: Kotest }
       - { name: Secure coding }
+  - name: Architecture
+    keywords:
+      - { name: Solution architecture }
+      - { name: Enterprise architecture }
+      - { name: Integration patterns }
+      - { name: Modernization }
   - name: Tooling
     keywords:
       - { name: JetBrains IDEs }
@@ -174,6 +178,7 @@ skills:
       - { name: Platform strategy }
   - name: Leadership
     keywords:
+      - { name: Team leadership }
       - { name: Hiring & interviewing }
       - { name: Mentoring & coaching }
       - { name: Technical delivery leadership }
@@ -194,7 +199,8 @@ work:
     startDate: 2024-12
     summary: >-
       Consultant across 4+ client engagements in financial services, insurance, identity management, and enterprise
-      web, spanning full-stack development, delivery leadership, coaching, and generative AI.
+      web, spanning solution architecture, modernization, full-stack development, delivery leadership, coaching, and
+      generative AI.
     highlights:
       - text: "Ranked #1 interviewer for 2025 and the first half of 2026, with 30+ interviews and ~10 hires still with the company."
         tags: [leadership, hiring]
@@ -209,11 +215,22 @@ work:
           reworked the frontend, built its first public API and secured it, and moved identity to PingOne, migrating
           Active Directory and LDAP users.
         tags: [frontend, architecture, security]
+      - text: >-
+          Designed that public API's solution architecture with the client's architecture team, taking the design
+          document and diagram through 13+ iterations: full isolation in a DMZ, reading from a replica of the
+          production database.
+        tags: [architecture, security]
+      - text: >-
+          Led team efforts such as monitoring and alerting and the UI implementation decisions, and was one of the leads
+          who delivered a federally backed bank's first public API by its deadline.
+        tags: [leadership, delivery]
+      - text: Led the company's C# group, walking engineers through new language and .NET features as they shipped.
+        tags: [leadership, mentoring]
       - text: Helped design a digital-identity company's webinar platform in Figma.
         tags: [design]
       - text: Mentor and teach the company's apprentices.
         tags: [leadership, mentoring]
-    technologies: ["C#", Java, TypeScript, JavaScript, Python, SQL, HTML, CSS / Sass / Less, .NET Framework, Spring Boot, Spring Data JPA, GraphQL, Node.js, Vue.js, React, Tailwind, Material UI, npm, Gradle, Maven, SQL Server, SQLite, Databricks, dbt, AWS Bedrock, Azure, Docker, Kubernetes, Ansible, PingOne, Active Directory / LDAP, Git, GitHub Actions, Jenkins, Azure DevOps, Visual Studio / VS Code, Postman, Bash, PowerShell, Figma, Test automation, Playwright, Bruno, Cypress, Selenium, Gherkin, LLM evaluation, Data modeling, Enterprise architecture, Integration patterns, Secure coding, Scrum, Agile, GitHub Projects, ServiceNow, Technical delivery leadership, Technical delivery, Platform strategy, Estimation and proofs of concept, "Hiring & interviewing", "Mentoring & coaching", Stakeholder management, Written communication, Communication, Manual process documentation, Prioritization under change, MS Office]
+    technologies: ["C#", Java, TypeScript, JavaScript, Python, SQL, HTML, CSS / Sass / Less, .NET Framework, Spring Boot, Spring Data JPA, GraphQL, Node.js, Vue.js, React, Tailwind, Material UI, npm, Gradle, Maven, SQL Server, SQLite, Databricks, dbt, AWS Bedrock, Azure, Docker, Kubernetes, Ansible, PingOne, Active Directory / LDAP, Git, GitHub Actions, Jenkins, Azure DevOps, Visual Studio / VS Code, Postman, Bash, PowerShell, Figma, Test automation, Playwright, Bruno, Cypress, Selenium, Gherkin, LLM evaluation, Data modeling, Solution architecture, Modernization, Enterprise architecture, Integration patterns, Secure coding, Scrum, Agile, GitHub Projects, ServiceNow, Team leadership, Technical delivery leadership, Technical delivery, Platform strategy, Estimation and proofs of concept, "Hiring & interviewing", "Mentoring & coaching", Stakeholder management, Written communication, Communication, Manual process documentation, Prioritization under change, MS Office]
 
   - name: Patient Preferred Financial Services
     url: https://patientpreferredservices.com
@@ -229,11 +246,15 @@ work:
       - text: Cut monthly AWS costs ~91% (~$1,400 → ~$120) over three years while improving availability, stability, and speed.
         tags: [architecture, cost]
       - text: >-
-          Modernized the platform from an AngularJS frontend, .NET Framework API, and SQL Server with SQL Jobs on Windows Server 2012 EC2 instances to SSR Next.js on AWS via OpenNext, modern .NET Minimal APIs on AWS Lambda, PostgreSQL on AWS RDS, and crontab on a nano Linux instance.
+          Led the platform's modernization end to end, from an AngularJS frontend, .NET Framework API, and SQL Server with SQL Jobs on Windows Server 2012 EC2 instances to SSR Next.js on AWS via OpenNext, modern .NET Minimal APIs on AWS Lambda, PostgreSQL on AWS RDS, and crontab on a nano Linux instance.
         tags: [architecture]
       - text: Built resiliency and fallback plans into critical third-party integrations, including ACH payments.
         tags: [architecture, vendors]
-    technologies: ["C#", TypeScript, JavaScript, SQL, HTML, CSS / Sass / Less, .NET Framework, .NET (Core), React / Next.js, AngularJS, Node.js, Tailwind, npm, NuGet, Dapper, SQL Server, PostgreSQL, Redis, SSMS / SSIS, SQL Server Data Tools, AWS, EC2, S3, RDS, CloudFront, Lambda, OpenNext, Docker, Kubernetes, Linux (cron), Terraform, Git, GitHub Actions, Visual Studio / VS Code, Postman, Bash, PowerShell, Test automation, Playwright, Gherkin, Production software engineering, Payment scheduling and processing, Data modeling, Enterprise architecture, Integration patterns, Secure coding, Scrum, GitHub Projects, Jira, "Technology strategy & budgeting", Platform strategy, Technical delivery, Vendor management, Stakeholder management, Communication, Manual process documentation, Working without source control, Prioritization under change, MS Office]
+      - text: >-
+          Lead the company's technology direction, and directed contractors and vendor developers through the platform
+          handoff and modernization.
+        tags: [leadership, vendors]
+    technologies: ["C#", TypeScript, JavaScript, SQL, HTML, CSS / Sass / Less, .NET Framework, .NET (Core), React / Next.js, AngularJS, Node.js, Tailwind, npm, NuGet, Dapper, SQL Server, PostgreSQL, Redis, SSMS / SSIS, SQL Server Data Tools, AWS, EC2, S3, RDS, CloudFront, Lambda, OpenNext, Docker, Kubernetes, Linux (cron), Terraform, Git, GitHub Actions, Visual Studio / VS Code, Postman, Bash, PowerShell, Test automation, Playwright, Gherkin, Production software engineering, Payment scheduling and processing, Data modeling, Solution architecture, Modernization, Enterprise architecture, Integration patterns, Secure coding, Scrum, GitHub Projects, Jira, "Technology strategy & budgeting", Platform strategy, Team leadership, Technical delivery, Vendor management, Stakeholder management, Communication, Manual process documentation, Working without source control, Prioritization under change, MS Office]
 
   - name: Principal Financial Group
     position: Contract Senior Software Engineer
@@ -246,7 +267,7 @@ work:
         tags: [delivery]
       - text: Set up CI/CD in GitHub Actions and supported on-prem-to-AWS migrations using Lambda and SNS.
         tags: [architecture]
-    technologies: ["C#", .NET Framework, .NET (Core), NuGet, AWS, Lambda, SQL Server, Git, GitHub, GitHub Actions, Azure DevOps, Visual Studio / VS Code, Postman, Bash, PowerShell, Enterprise architecture, Integration patterns, Secure coding, Scrum, Technical delivery, Platform strategy, Manual process documentation, Communication, MS Office]
+    technologies: ["C#", .NET Framework, .NET (Core), NuGet, AWS, Lambda, SQL Server, Git, GitHub, GitHub Actions, Azure DevOps, Visual Studio / VS Code, Postman, Bash, PowerShell, Modernization, Enterprise architecture, Integration patterns, Secure coding, Scrum, Technical delivery, Platform strategy, Manual process documentation, Communication, MS Office]
 
   - name: Wellabe, Inc.
     position: Software Engineer 3
@@ -255,7 +276,9 @@ work:
     endDate: 2024-06
     summary: Led small teams modernizing the company's software and unifying its tech stack.
     highlights:
-      - text: Led the team that owned the company's main revenue-generating product, training and supporting every engineer on it.
+      - text: >-
+          Technical lead for a team of five engineers that owned the company's main revenue-generating product, training
+          and supporting every engineer on it.
         tags: [leadership]
       - text: Mentored 7 junior and mid-level engineers and paired with each intern for their entire internship.
         tags: [leadership, mentoring]
@@ -264,7 +287,7 @@ work:
       - text: Reengineered CI/CD to increase developer throughput and added test-coverage requirements.
         tags: [delivery]
       - text: Improved business-critical daily batch programs and built a department wiki to centralize documentation.
-    technologies: ["C#", HTML, CSS / Sass / Less, .NET (Core), .NET Framework, Blazor, WPF, Tailwind, Material UI, NuGet, MongoDB, Elasticsearch, SQL Server, Git, Azure DevOps, Visual Studio / VS Code, Postman, Bash, PowerShell, BizTalk migration, Data modeling, Enterprise architecture, Integration patterns, Secure coding, Scrum, Technical delivery leadership, Technical delivery, Platform strategy, "Mentoring & coaching", Stakeholder management, Written communication, Communication, Manual process documentation, MS Office]
+    technologies: ["C#", HTML, CSS / Sass / Less, .NET (Core), .NET Framework, Blazor, WPF, Tailwind, Material UI, NuGet, MongoDB, Elasticsearch, SQL Server, Git, Azure DevOps, Visual Studio / VS Code, Postman, Bash, PowerShell, BizTalk migration, Data modeling, Solution architecture, Modernization, Enterprise architecture, Integration patterns, Secure coding, Scrum, Team leadership, Technical delivery leadership, Technical delivery, Platform strategy, "Mentoring & coaching", Stakeholder management, Written communication, Communication, Manual process documentation, MS Office]
 
   - name: Far Reach Inc.
     position: Contract Senior Software Developer
@@ -274,7 +297,7 @@ work:
     summary: >-
       Built full-stack features for a homegrown ERP system with Angular, RxJS, .NET, and SQL Server on Azure, using
       ASP.NET Boilerplate, PrimeNG, and Bootstrap, and upgraded the company's internal .NET applications.
-    technologies: ["C#", TypeScript, JavaScript, SQL, HTML, CSS / Sass / Less, .NET Framework, .NET (Core), Angular, RxJS, Bootstrap, Entity Framework Core, NuGet, npm, SQL Server, Azure, Git, Azure DevOps, Visual Studio / VS Code, Postman, Bash, PowerShell, Data modeling, Enterprise architecture, Integration patterns, Secure coding, Scrum, Technical delivery, Platform strategy, Communication, MS Office]
+    technologies: ["C#", TypeScript, JavaScript, SQL, HTML, CSS / Sass / Less, .NET Framework, .NET (Core), Angular, RxJS, Bootstrap, Entity Framework Core, NuGet, npm, SQL Server, Azure, Git, Azure DevOps, Visual Studio / VS Code, Postman, Bash, PowerShell, Data modeling, Modernization, Enterprise architecture, Integration patterns, Secure coding, Scrum, Technical delivery, Platform strategy, Communication, MS Office]
 
   - name: Hy-Vee, Inc.
     position: Software Engineer
@@ -294,7 +317,9 @@ work:
         tags: [delivery, leadership]
       - text: Cut CI/CD build times by 50%+.
         tags: [delivery]
-    technologies: ["C#", Visual Basic (VB.NET), Kotlin, Java, JavaScript, HTML, CSS / Sass / Less, .NET Framework, Spring Boot, Spring Data JPA, Ktor, Exposed, GraphQL, Apollo GraphQL, Express, React, RxJS, Tailwind, DevExpress, NuGet, Yarn, Gradle, Maven, Redis, Elasticsearch, SQL Server, SQLite, SSMS / SSIS, SQL Server Data Tools, Google Cloud, Docker, Kubernetes, GitHub, Git, Concourse CI, JetBrains IDEs, Visual Studio / VS Code, Postman, Bash, PowerShell, Test automation, Playwright, Kotest, Cypress, Gherkin, Data modeling, Enterprise architecture, Integration patterns, Secure coding, Scrum, Kanban, Jira, Technical delivery leadership, Technical delivery, Stakeholder management, Communication, Manual process documentation, Prioritization under change, MS Office]
+      - text: Led interns and guided junior (level 1) engineers on the team.
+        tags: [leadership, mentoring]
+    technologies: ["C#", Visual Basic (VB.NET), Kotlin, Java, JavaScript, HTML, CSS / Sass / Less, .NET Framework, Spring Boot, Spring Data JPA, Ktor, Exposed, GraphQL, Apollo GraphQL, Express, React, RxJS, Tailwind, DevExpress, NuGet, Yarn, Gradle, Maven, Redis, Elasticsearch, SQL Server, SQLite, SSMS / SSIS, SQL Server Data Tools, Google Cloud, Docker, Kubernetes, GitHub, Git, Concourse CI, JetBrains IDEs, Visual Studio / VS Code, Postman, Bash, PowerShell, Test automation, Playwright, Kotest, Cypress, Gherkin, Data modeling, Solution architecture, Modernization, Enterprise architecture, Integration patterns, Secure coding, Scrum, Kanban, Jira, Team leadership, Technical delivery leadership, Technical delivery, Stakeholder management, Communication, Manual process documentation, Prioritization under change, MS Office]
 
   - name: Stine Seed, Inc.
     position: Software Developer
